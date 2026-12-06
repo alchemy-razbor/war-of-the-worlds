@@ -1,0 +1,3672 @@
+{
+  "bookId": "war-of-the-worlds",
+  "bookTitle": "Война миров",
+  "bookAuthor": "Герберт Уэллс, 1897–1898",
+  "totalDurationSec": 10261.85,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 284.98,
+      "audio": "media/chapters/ch00.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Студент-биолог"
+        },
+        {
+          "time": 45.52,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Дом у железной дороги"
+        },
+        {
+          "time": 51.56,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Велосипед на просёлке"
+        },
+        {
+          "time": 65.4,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Песчаный карьер на пустоши"
+        },
+        {
+          "time": 80.92,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Два брата на прогулке"
+        },
+        {
+          "time": 84.92,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Далёкий остров"
+        },
+        {
+          "time": 92.8,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Тень над городком"
+        },
+        {
+          "time": 106.52,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Рукопись на столе"
+        },
+        {
+          "time": 116.32,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Журнал по частям"
+        },
+        {
+          "time": 126.76,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Читатель ждёт продолжения"
+        },
+        {
+          "time": 141.6,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Страх вторжения"
+        },
+        {
+          "time": 151.24,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Перевёрнутая карта"
+        },
+        {
+          "time": 179.2,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Голос по радио"
+        },
+        {
+          "time": 192.96,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Газеты против радио"
+        },
+        {
+          "time": 206.04,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Пожар в Кито"
+        },
+        {
+          "time": 233.6,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Кабинет астронома"
+        },
+        {
+          "time": 246.56,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Чей это мир?"
+        },
+        {
+          "time": 252.32,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Человек и мир"
+        },
+        {
+          "time": 275.04,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Последняя глава номера"
+        },
+        {
+          "time": 279.04,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Красная точка в зените"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Накануне войны",
+      "shortTitle": "Накануне войны",
+      "duration": 281.78,
+      "audio": "media/chapters/ch01.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Земля из глубины космоса"
+        },
+        {
+          "time": 20.52,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Капля воды под микроскопом"
+        },
+        {
+          "time": 35.04,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Самодовольный мир"
+        },
+        {
+          "time": 65.44,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Глаза из бездны"
+        },
+        {
+          "time": 95.44,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Остывающий Марс"
+        },
+        {
+          "time": 101.76,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Холодная зима на экваторе"
+        },
+        {
+          "time": 126.88,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Утренняя звезда надежды"
+        },
+        {
+          "time": 134.32,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Тёплая зелёная планета"
+        },
+        {
+          "time": 158.28,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Лемуры на ветке"
+        },
+        {
+          "time": 165.28,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Борьба за существование"
+        },
+        {
+          "time": 195.24,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Бизоны в прерии"
+        },
+        {
+          "time": 200.76,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Птица додо"
+        },
+        {
+          "time": 206.28,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Опустевший берег Тасмании"
+        },
+        {
+          "time": 211.8,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Зеркало"
+        },
+        {
+          "time": 233.88,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Астроном у телескопа"
+        },
+        {
+          "time": 240.84,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Звезда войны"
+        },
+        {
+          "time": 245.52,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Отливка пушки"
+        },
+        {
+          "time": 254.2,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Вспышка на Марсе"
+        },
+        {
+          "time": 270.88,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Телеграмма с Явы"
+        },
+        {
+          "time": 274.88,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Маленькая заметка"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Падающая звезда",
+      "shortTitle": "Падающая звезда",
+      "duration": 308.98,
+      "audio": "media/chapters/ch02.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Встреча в Оттершоу"
+        },
+        {
+          "time": 13.44,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Ночная обсерватория"
+        },
+        {
+          "time": 24.08,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Планета в телескопе"
+        },
+        {
+          "time": 35.28,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Снаряд в пустоте"
+        },
+        {
+          "time": 54.32,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Вскрик Огилви"
+        },
+        {
+          "time": 69.2,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Один шанс против миллиона"
+        },
+        {
+          "time": 88.64,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Десять вспышек"
+        },
+        {
+          "time": 93.88,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Карикатура в журнале"
+        },
+        {
+          "time": 114.28,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Урок езды на велосипеде"
+        },
+        {
+          "time": 124.0,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Груда журналов"
+        },
+        {
+          "time": 133.36,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Вечерняя прогулка"
+        },
+        {
+          "time": 163.36,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Огненная черта над Винчестером"
+        },
+        {
+          "time": 171.52,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Он ничего не заметил"
+        },
+        {
+          "time": 181.76,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Цилиндр в карьере"
+        },
+        {
+          "time": 209.76,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Крышка вращается"
+        },
+        {
+          "time": 224.16,
+          "src": "media/slides/ch02_016.webp",
+          "title": "«Там внутри человек!»"
+        },
+        {
+          "time": 234.12,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Трактирщик и безумец"
+        },
+        {
+          "time": 238.12,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Гендерсон с лопатой"
+        },
+        {
+          "time": 268.16,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Телеграмма в Лондон"
+        },
+        {
+          "time": 291.16,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Газетчик у калитки"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Цилиндр открывается",
+      "shortTitle": "Цилиндр открывается",
+      "duration": 315.46,
+      "audio": "media/chapters/ch03.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Мальчишки на краю ямы"
+        },
+        {
+          "time": 10.28,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Первые зеваки"
+        },
+        {
+          "time": 22.64,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Как ржавый газгольдер"
+        },
+        {
+          "time": 53.52,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Мечта о манускрипте"
+        },
+        {
+          "time": 74.96,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Пустошь не узнать"
+        },
+        {
+          "time": 102.16,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Стент на крышке"
+        },
+        {
+          "time": 111.2,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Поручение"
+        },
+        {
+          "time": 129.48,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Толпа на закате"
+        },
+        {
+          "time": 133.48,
+          "src": "media/slides/ch03_009.webp",
+          "title": "«Оно вертится»"
+        },
+        {
+          "time": 142.16,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Продавец на цилиндре"
+        },
+        {
+          "time": 155.6,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Крышка падает"
+        },
+        {
+          "time": 175.16,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Два диска в темноте"
+        },
+        {
+          "time": 184.64,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Толпа отшатнулась"
+        },
+        {
+          "time": 193.92,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Марсианин вылезает"
+        },
+        {
+          "time": 203.08,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Взгляд в упор"
+        },
+        {
+          "time": 240.84,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Как тюк кожи"
+        },
+        {
+          "time": 248.88,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Бегство к соснам"
+        },
+        {
+          "time": 257.36,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Голова над краем ямы"
+        },
+        {
+          "time": 276.52,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Он не смог"
+        },
+        {
+          "time": 305.16,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Бочонок на фоне заката"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Тепловой луч",
+      "shortTitle": "Тепловой луч",
+      "duration": 273.99,
+      "audio": "media/chapters/ch04.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Между страхом и любопытством"
+        },
+        {
+          "time": 22.2,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Мачта с диском"
+        },
+        {
+          "time": 30.24,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Сосед"
+        },
+        {
+          "time": 55.68,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Полумесяц из людей"
+        },
+        {
+          "time": 70.8,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Делегация с белым флагом"
+        },
+        {
+          "time": 95.68,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Три клуба зелёного дыма"
+        },
+        {
+          "time": 102.92,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Силуэты на краю"
+        },
+        {
+          "time": 106.92,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Горбатая тень"
+        },
+        {
+          "time": 112.52,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Вспышка"
+        },
+        {
+          "time": 137.36,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Огненная кривая"
+        },
+        {
+          "time": 148.36,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Огонь проходит мимо"
+        },
+        {
+          "time": 163.6,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Пожар у станции"
+        },
+        {
+          "time": 167.6,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Купол опускается"
+        },
+        {
+          "time": 171.6,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Пустая пустошь"
+        },
+        {
+          "time": 197.28,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Один на пустоши"
+        },
+        {
+          "time": 205.08,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Бегство по вереску"
+        },
+        {
+          "time": 222.72,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Кто-то играет"
+        },
+        {
+          "time": 229.4,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Яма за спиной"
+        },
+        {
+          "time": 244.48,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Статья о прогрессе"
+        },
+        {
+          "time": 259.24,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Разум и ужас"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Последний обед",
+      "shortTitle": "Последний обед",
+      "duration": 316.33,
+      "audio": "media/chapters/ch05.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Параболическое зеркало"
+        },
+        {
+          "time": 31.76,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Вечер на дороге"
+        },
+        {
+          "time": 38.8,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Полисмены сдерживают толпу"
+        },
+        {
+          "time": 43.36,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Телеграмма в казармы"
+        },
+        {
+          "time": 55.92,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Луч над головами"
+        },
+        {
+          "time": 66.04,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Как стадо"
+        },
+        {
+          "time": 77.44,
+          "src": "media/slides/ch05_007.webp",
+          "title": "У моста через канал"
+        },
+        {
+          "time": 108.72,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Будто ничего не было"
+        },
+        {
+          "time": 113.24,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Поезд в ночи"
+        },
+        {
+          "time": 133.88,
+          "src": "media/slides/ch05_010.webp",
+          "title": "«Сыты по горло»"
+        },
+        {
+          "time": 184.68,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Возвращение домой"
+        },
+        {
+          "time": 205.84,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Рука на руке"
+        },
+        {
+          "time": 219.28,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Налитый свинцом"
+        },
+        {
+          "time": 230.64,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Утренние газеты"
+        },
+        {
+          "time": 242.36,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Розовый абажур"
+        },
+        {
+          "time": 249.56,
+          "src": "media/slides/ch05_016.webp",
+          "title": "«Один хороший снаряд»"
+        },
+        {
+          "time": 270.4,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Солидная птица"
+        },
+        {
+          "time": 274.84,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Моряки высаживаются"
+        },
+        {
+          "time": 296.32,
+          "src": "media/slides/ch05_019.webp",
+          "title": "«Завтра разделаемся»"
+        },
+        {
+          "time": 300.32,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Последний мирный вечер"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Пятница вечером",
+      "shortTitle": "Пятница вечером",
+      "duration": 301.69,
+      "audio": "media/chapters/ch06.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Круг в пять миль"
+        },
+        {
+          "time": 28.44,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Редакция не верит"
+        },
+        {
+          "time": 65.88,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Обычный вечер"
+        },
+        {
+          "time": 83.12,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Мальчишка с газетой"
+        },
+        {
+          "time": 99.08,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Из окна вагона"
+        },
+        {
+          "time": 114.88,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Ночная пустошь"
+        },
+        {
+          "time": 122.96,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Отравленная стрела"
+        },
+        {
+          "time": 131.64,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Оцепление"
+        },
+        {
+          "time": 141.68,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Войска из Олдершота"
+        },
+        {
+          "time": 154.04,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Второй цилиндр"
+        },
+        {
+          "time": 182.08,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Жаворонки"
+        },
+        {
+          "time": 188.12,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Молочник"
+        },
+        {
+          "time": 216.4,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Горсть клубники"
+        },
+        {
+          "time": 224.88,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Дым над лесом"
+        },
+        {
+          "time": 249.0,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Сапёры у моста"
+        },
+        {
+          "time": 255.36,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Часовой"
+        },
+        {
+          "time": 261.2,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Спор о прикрытии"
+        },
+        {
+          "time": 275.28,
+          "src": "media/slides/ch06_018.webp",
+          "title": "«Сниппи — кролик»"
+        },
+        {
+          "time": 280.16,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Маленький смуглый солдат"
+        },
+        {
+          "time": 286.76,
+          "src": "media/slides/ch06_020.webp",
+          "title": "«Даже не грех»"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Сражение начинается",
+      "shortTitle": "Сражение начинается",
+      "duration": 282.28,
+      "audio": "media/chapters/ch07.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Колокольня под охраной"
+        },
+        {
+          "time": 16.68,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Табачный торговец"
+        },
+        {
+          "time": 28.56,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Флаг на жерди"
+        },
+        {
+          "time": 33.16,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Как мычание коровы"
+        },
+        {
+          "time": 50.8,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Мечты школьника"
+        },
+        {
+          "time": 77.16,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Обстрел леса"
+        },
+        {
+          "time": 90.2,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Чай в саду"
+        },
+        {
+          "time": 106.0,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Колокольня рушится"
+        },
+        {
+          "time": 111.16,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Треснувшая труба"
+        },
+        {
+          "time": 120.16,
+          "src": "media/slides/ch07_010.webp",
+          "title": "На дорогу!"
+        },
+        {
+          "time": 126.28,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Служанка и сундук"
+        },
+        {
+          "time": 162.04,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Гусары на холме"
+        },
+        {
+          "time": 183.52,
+          "src": "media/slides/ch07_013.webp",
+          "title": "«Я даю два»"
+        },
+        {
+          "time": 216.72,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Серебро в скатерти"
+        },
+        {
+          "time": 231.8,
+          "src": "media/slides/ch07_015.webp",
+          "title": "«Вроде суповой миски»"
+        },
+        {
+          "time": 242.8,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Сундук на задке"
+        },
+        {
+          "time": 247.52,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Вниз по склону"
+        },
+        {
+          "time": 251.52,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Пшеничные поля"
+        },
+        {
+          "time": 259.24,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Столбы чёрного дыма"
+        },
+        {
+          "time": 277.68,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Второй холм в дыму"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Гроза",
+      "shortTitle": "Гроза",
+      "duration": 320.6,
+      "audio": "media/chapters/ch08.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Шиповник у дороги"
+        },
+        {
+          "time": 19.84,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Молчаливая жена"
+        },
+        {
+          "time": 26.96,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Ужин у родных"
+        },
+        {
+          "time": 37.44,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Лихорадка в крови"
+        },
+        {
+          "time": 64.8,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Жена в освещённой двери"
+        },
+        {
+          "time": 101.4,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Кровавое зарево"
+        },
+        {
+          "time": 109.8,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Пустая улица Рипли"
+        },
+        {
+          "time": 118.04,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Третья падающая звезда"
+        },
+        {
+          "time": 124.24,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Лошадь понесла"
+        },
+        {
+          "time": 142.6,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Треножник в молнии"
+        },
+        {
+          "time": 163.56,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Складной стул"
+        },
+        {
+          "time": 177.24,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Второй треножник навстречу"
+        },
+        {
+          "time": 187.04,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Опрокинутая двуколка"
+        },
+        {
+          "time": 200.04,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Колесо и треножник"
+        },
+        {
+          "time": 222.08,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Рыбачья корзина"
+        },
+        {
+          "time": 243.96,
+          "src": "media/slides/ch08_016.webp",
+          "title": "«Элу… элу…»"
+        },
+        {
+          "time": 258.52,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Канавой к лесу"
+        },
+        {
+          "time": 275.04,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Столкновение в темноте"
+        },
+        {
+          "time": 283.88,
+          "src": "media/slides/ch08_019.webp",
+          "title": "У забора"
+        },
+        {
+          "time": 308.56,
+          "src": "media/slides/ch08_020.webp",
+          "title": "У лестницы"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. У окна",
+      "shortTitle": "У окна",
+      "duration": 280.05,
+      "audio": "media/chapters/ch09.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Виски и сухая одежда"
+        },
+        {
+          "time": 11.08,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Окно кабинета"
+        },
+        {
+          "time": 21.72,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Тени на фоне зарева"
+        },
+        {
+          "time": 34.04,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Горящий поезд"
+        },
+        {
+          "time": 47.28,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Как гончарные заводы"
+        },
+        {
+          "time": 53.04,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Сторонний зритель"
+        },
+        {
+          "time": 65.08,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Мозг в машине"
+        },
+        {
+          "time": 79.48,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Броненосец глазами дикаря"
+        },
+        {
+          "time": 103.12,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Марс над дымом"
+        },
+        {
+          "time": 108.24,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Солдат через забор"
+        },
+        {
+          "time": 112.64,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Разговор шёпотом"
+        },
+        {
+          "time": 129.12,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Плачет, как ребёнок"
+        },
+        {
+          "time": 155.36,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Пушка взлетает"
+        },
+        {
+          "time": 178.44,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Атака в штыки"
+        },
+        {
+          "time": 187.64,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Голова в капюшоне"
+        },
+        {
+          "time": 209.2,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Ползком по пеплу"
+        },
+        {
+          "time": 219.0,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Еда в темноте"
+        },
+        {
+          "time": 226.8,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Вытоптанный сад"
+        },
+        {
+          "time": 232.96,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Пепелище на рассвете"
+        },
+        {
+          "time": 254.6,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Гиганты любуются"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Воскресное утро в Уэйбридже",
+      "shortTitle": "Воскресное утро в Уэйбридже",
+      "duration": 273.68,
+      "audio": "media/chapters/ch10.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Уходим из дома"
+        },
+        {
+          "time": 19.44,
+          "src": "media/slides/ch10_002.webp",
+          "title": "«Сделаете её вдовой»"
+        },
+        {
+          "time": 29.76,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Фляга и сухари"
+        },
+        {
+          "time": 42.68,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Брошенные вещи"
+        },
+        {
+          "time": 48.48,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Буреломный лес"
+        },
+        {
+          "time": 53.92,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Гусары с гелиографом"
+        },
+        {
+          "time": 76.2,
+          "src": "media/slides/ch10_007.webp",
+          "title": "«Великаны в броне»"
+        },
+        {
+          "time": 90.96,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Лейтенант уезжает"
+        },
+        {
+          "time": 105.56,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Шесть пушек на лугу"
+        },
+        {
+          "time": 119.68,
+          "src": "media/slides/ch10_010.webp",
+          "title": "«Лук и стрелы против молнии»"
+        },
+        {
+          "time": 137.12,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Сборы в Байфлите"
+        },
+        {
+          "time": 152.16,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Старичок с орхидеями"
+        },
+        {
+          "time": 170.2,
+          "src": "media/slides/ch10_013.webp",
+          "title": "«Смерть идёт на нас!»"
+        },
+        {
+          "time": 174.2,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Растерянный взгляд"
+        },
+        {
+          "time": 201.32,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Суматоха в Уэйбридже"
+        },
+        {
+          "time": 221.08,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Викарий у обедни"
+        },
+        {
+          "time": 225.48,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Колокол звонит"
+        },
+        {
+          "time": 238.96,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Ступенька у колодца"
+        },
+        {
+          "time": 249.6,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Платформа, заваленная узлами"
+        },
+        {
+          "time": 262.4,
+          "src": "media/slides/ch10_020.webp",
+          "title": "У шлюза"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Бой у Шеппертона",
+      "shortTitle": "Бой у Шеппертона",
+      "duration": 325.88,
+      "audio": "media/chapters/ch11.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Переправа"
+        },
+        {
+          "time": 26.4,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Солдаты подшучивают"
+        },
+        {
+          "time": 35.68,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Первый выстрел"
+        },
+        {
+          "time": 52.56,
+          "src": "media/slides/ch11_004.webp",
+          "title": "«Солдаты задержат их»"
+        },
+        {
+          "time": 62.88,
+          "src": "media/slides/ch11_005.webp",
+          "title": "«Вон они!»"
+        },
+        {
+          "time": 66.88,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Пять треножников"
+        },
+        {
+          "time": 81.6,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Луч над Чертси"
+        },
+        {
+          "time": 87.8,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Мёртвое молчание"
+        },
+        {
+          "time": 107.04,
+          "src": "media/slides/ch11_009.webp",
+          "title": "«Ныряйте!»"
+        },
+        {
+          "time": 116.76,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Как муравьи"
+        },
+        {
+          "time": 148.32,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Залп у Шеппертона"
+        },
+        {
+          "time": 161.2,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Колпак разлетается"
+        },
+        {
+          "time": 168.52,
+          "src": "media/slides/ch11_013.webp",
+          "title": "«Сбит!»"
+        },
+        {
+          "time": 176.52,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Слепая машина"
+        },
+        {
+          "time": 198.8,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Падение в реку"
+        },
+        {
+          "time": 206.64,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Кипящая волна"
+        },
+        {
+          "time": 236.2,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Над останками товарища"
+        },
+        {
+          "time": 240.48,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Огонь на берегах"
+        },
+        {
+          "time": 256.52,
+          "src": "media/slides/ch11_019.webp",
+          "title": "На песчаной отмели"
+        },
+        {
+          "time": 277.16,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Уносят своего"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. Встреча со священником",
+      "shortTitle": "Встреча со священником",
+      "duration": 319.23,
+      "audio": "media/chapters/ch12.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Отступление"
+        },
+        {
+          "time": 34.16,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Пушки в каждом кусте"
+        },
+        {
+          "time": 40.04,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Разведчик с гелиографом"
+        },
+        {
+          "time": 44.88,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Пустая лодка"
+        },
+        {
+          "time": 57.12,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Пожар без толпы"
+        },
+        {
+          "time": 70.56,
+          "src": "media/slides/ch12_006.webp",
+          "title": "В тени изгороди"
+        },
+        {
+          "time": 86.88,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Священник рядом"
+        },
+        {
+          "time": 100.64,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Разглядывают друг друга"
+        },
+        {
+          "time": 125.16,
+          "src": "media/slides/ch12_009.webp",
+          "title": "«Чем мы согрешили?»"
+        },
+        {
+          "time": 139.0,
+          "src": "media/slides/ch12_010.webp",
+          "title": "«А кто такие мы сами?»"
+        },
+        {
+          "time": 153.96,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Разрушенная церковь"
+        },
+        {
+          "time": 160.16,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Дым к небу"
+        },
+        {
+          "time": 177.12,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Страшный суд"
+        },
+        {
+          "time": 184.8,
+          "src": "media/slides/ch12_014.webp",
+          "title": "«Будьте мужчиной»"
+        },
+        {
+          "time": 204.12,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Бог не страховой агент"
+        },
+        {
+          "time": 232.52,
+          "src": "media/slides/ch12_016.webp",
+          "title": "«Вестник божий»"
+        },
+        {
+          "time": 236.52,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Мигание в небе"
+        },
+        {
+          "time": 244.8,
+          "src": "media/slides/ch12_018.webp",
+          "title": "«Слушайте!»"
+        },
+        {
+          "time": 254.0,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Майский жук и месяц"
+        },
+        {
+          "time": 266.16,
+          "src": "media/slides/ch12_020.webp",
+          "title": "Тропинка на север"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. Брат в Лондоне",
+      "shortTitle": "Брат в Лондоне",
+      "duration": 316.04,
+      "audio": "media/chapters/ch13.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Студент над книгами"
+        },
+        {
+          "time": 17.24,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Субботние газеты"
+        },
+        {
+          "time": 52.84,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Мюзик-холл"
+        },
+        {
+          "time": 56.92,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Ночной вокзал Ватерлоо"
+        },
+        {
+          "time": 93.0,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Разбежался зверинец"
+        },
+        {
+          "time": 124.44,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Воскресная служба"
+        },
+        {
+          "time": 134.12,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Праздничный Лондон"
+        },
+        {
+          "time": 145.68,
+          "src": "media/slides/ch13_008.webp",
+          "title": "«Их нужно подтянуть!»"
+        },
+        {
+          "time": 151.32,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Молодой человек в синем"
+        },
+        {
+          "time": 166.92,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Пушки на платформах"
+        },
+        {
+          "time": 181.88,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Армия спасения"
+        },
+        {
+          "time": 187.76,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Бурая пена на Темзе"
+        },
+        {
+          "time": 201.48,
+          "src": "media/slides/ch13_013.webp",
+          "title": "Газетчики бегут"
+        },
+        {
+          "time": 214.88,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Брат читает"
+        },
+        {
+          "time": 243.96,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Карта Суррея в витрине"
+        },
+        {
+          "time": 267.24,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Первые беженцы"
+        },
+        {
+          "time": 282.8,
+          "src": "media/slides/ch13_017.webp",
+          "title": "«Паровые котлы на ходулях»"
+        },
+        {
+          "time": 289.16,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Как в день скачек"
+        },
+        {
+          "time": 293.16,
+          "src": "media/slides/ch13_019.webp",
+          "title": "Гул орудий"
+        },
+        {
+          "time": 308.64,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Парочки в парке"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Раздел 14. Лондон просыпается",
+      "shortTitle": "Лондон просыпается",
+      "duration": 277.71,
+      "audio": "media/chapters/ch14.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch14_001.webp",
+          "title": "Стук молотков"
+        },
+        {
+          "time": 15.96,
+          "src": "media/slides/ch14_002.webp",
+          "title": "«Они идут!»"
+        },
+        {
+          "time": 21.68,
+          "src": "media/slides/ch14_003.webp",
+          "title": "Набат"
+        },
+        {
+          "time": 26.36,
+          "src": "media/slides/ch14_004.webp",
+          "title": "Карета во весь опор"
+        },
+        {
+          "time": 30.36,
+          "src": "media/slides/ch14_005.webp",
+          "title": "Сосед в подтяжках"
+        },
+        {
+          "time": 36.56,
+          "src": "media/slides/ch14_006.webp",
+          "title": "Ранние газеты"
+        },
+        {
+          "time": 47.08,
+          "src": "media/slides/ch14_007.webp",
+          "title": "Лондон просыпается"
+        },
+        {
+          "time": 66.16,
+          "src": "media/slides/ch14_008.webp",
+          "title": "«Чёрный дым!»"
+        },
+        {
+          "time": 70.2,
+          "src": "media/slides/ch14_009.webp",
+          "title": "Газета за шиллинг"
+        },
+        {
+          "time": 100.92,
+          "src": "media/slides/ch14_010.webp",
+          "title": "Донесение"
+        },
+        {
+          "time": 124.04,
+          "src": "media/slides/ch14_011.webp",
+          "title": "Шесть миллионов бегут"
+        },
+        {
+          "time": 146.12,
+          "src": "media/slides/ch14_012.webp",
+          "title": "Хозяйка в капоте"
+        },
+        {
+          "time": 173.12,
+          "src": "media/slides/ch14_013.webp",
+          "title": "Трое на фоне заката"
+        },
+        {
+          "time": 188.24,
+          "src": "media/slides/ch14_014.webp",
+          "title": "Добровольцы бегут"
+        },
+        {
+          "time": 201.28,
+          "src": "media/slides/ch14_015.webp",
+          "title": "Батарея за соснами"
+        },
+        {
+          "time": 213.16,
+          "src": "media/slides/ch14_016.webp",
+          "title": "Треножник падает"
+        },
+        {
+          "time": 218.68,
+          "src": "media/slides/ch14_017.webp",
+          "title": "Ответ второго"
+        },
+        {
+          "time": 232.56,
+          "src": "media/slides/ch14_018.webp",
+          "title": "Совещание"
+        },
+        {
+          "time": 240.0,
+          "src": "media/slides/ch14_019.webp",
+          "title": "Грибной нарост чинит машину"
+        },
+        {
+          "time": 263.0,
+          "src": "media/slides/ch14_020.webp",
+          "title": "Чёрные трубы"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Раздел 15. Чёрный дым",
+      "shortTitle": "Чёрный дым",
+      "duration": 353.06,
+      "audio": "media/chapters/ch15.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch15_001.webp",
+          "title": "Сигнальные ракеты"
+        },
+        {
+          "time": 15.6,
+          "src": "media/slides/ch15_002.webp",
+          "title": "Шагают по облакам"
+        },
+        {
+          "time": 27.92,
+          "src": "media/slides/ch15_003.webp",
+          "title": "В канаву"
+        },
+        {
+          "time": 38.2,
+          "src": "media/slides/ch15_004.webp",
+          "title": "Подкова"
+        },
+        {
+          "time": 54.56,
+          "src": "media/slides/ch15_005.webp",
+          "title": "Пушки ждут"
+        },
+        {
+          "time": 81.04,
+          "src": "media/slides/ch15_006.webp",
+          "title": "Потревоженный улей"
+        },
+        {
+          "time": 100.0,
+          "src": "media/slides/ch15_007.webp",
+          "title": "Пылающая Москва"
+        },
+        {
+          "time": 109.44,
+          "src": "media/slides/ch15_008.webp",
+          "title": "Выстрел трубы"
+        },
+        {
+          "time": 140.88,
+          "src": "media/slides/ch15_009.webp",
+          "title": "«Один Бог знает!»"
+        },
+        {
+          "time": 144.88,
+          "src": "media/slides/ch15_010.webp",
+          "title": "Чёрные холмы"
+        },
+        {
+          "time": 188.04,
+          "src": "media/slides/ch15_011.webp",
+          "title": "Газ течёт, как жидкость"
+        },
+        {
+          "time": 201.36,
+          "src": "media/slides/ch15_012.webp",
+          "title": "Человек на колокольне"
+        },
+        {
+          "time": 213.68,
+          "src": "media/slides/ch15_013.webp",
+          "title": "Струи пара"
+        },
+        {
+          "time": 218.96,
+          "src": "media/slides/ch15_014.webp",
+          "title": "Осадные орудия"
+        },
+        {
+          "time": 233.0,
+          "src": "media/slides/ch15_015.webp",
+          "title": "Четвёртый цилиндр"
+        },
+        {
+          "time": 239.2,
+          "src": "media/slides/ch15_016.webp",
+          "title": "Осиное гнездо"
+        },
+        {
+          "time": 292.88,
+          "src": "media/slides/ch15_017.webp",
+          "title": "Миноносцы уходят"
+        },
+        {
+          "time": 316.52,
+          "src": "media/slides/ch15_018.webp",
+          "title": "Батарея ждёт во мраке"
+        },
+        {
+          "time": 328.56,
+          "src": "media/slides/ch15_019.webp",
+          "title": "Чёрное облако"
+        },
+        {
+          "time": 343.48,
+          "src": "media/slides/ch15_020.webp",
+          "title": "Газ на улицах Ричмонда"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Раздел 16. Уход из Лондона",
+      "shortTitle": "Уход из Лондона",
+      "duration": 299.92,
+      "audio": "media/chapters/ch16.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch16_001.webp",
+          "title": "Волна страха"
+        },
+        {
+          "time": 30.96,
+          "src": "media/slides/ch16_002.webp",
+          "title": "Давка на вокзале"
+        },
+        {
+          "time": 41.48,
+          "src": "media/slides/ch16_003.webp",
+          "title": "Полиция теряет голову"
+        },
+        {
+          "time": 61.48,
+          "src": "media/slides/ch16_004.webp",
+          "title": "Машинисты отказываются"
+        },
+        {
+          "time": 79.24,
+          "src": "media/slides/ch16_005.webp",
+          "title": "Поезд сквозь толпу"
+        },
+        {
+          "time": 90.8,
+          "src": "media/slides/ch16_006.webp",
+          "title": "Велосипед через окно"
+        },
+        {
+          "time": 103.36,
+          "src": "media/slides/ch16_007.webp",
+          "title": "Обгоняя поток"
+        },
+        {
+          "time": 107.4,
+          "src": "media/slides/ch16_008.webp",
+          "title": "Пешком в Эджуэр"
+        },
+        {
+          "time": 111.4,
+          "src": "media/slides/ch16_009.webp",
+          "title": "Тихий проселок"
+        },
+        {
+          "time": 119.68,
+          "src": "media/slides/ch16_010.webp",
+          "title": "Нападение на коляску"
+        },
+        {
+          "time": 141.0,
+          "src": "media/slides/ch16_011.webp",
+          "title": "Удар первым"
+        },
+        {
+          "time": 152.36,
+          "src": "media/slides/ch16_012.webp",
+          "title": "Двое на одного"
+        },
+        {
+          "time": 162.28,
+          "src": "media/slides/ch16_013.webp",
+          "title": "Выстрел мисс Элфинстон"
+        },
+        {
+          "time": 167.0,
+          "src": "media/slides/ch16_014.webp",
+          "title": "«Возьмите»"
+        },
+        {
+          "time": 174.16,
+          "src": "media/slides/ch16_015.webp",
+          "title": "«Дайте мне вожжи»"
+        },
+        {
+          "time": 184.24,
+          "src": "media/slides/ch16_016.webp",
+          "title": "Привал у Нью-Барнета"
+        },
+        {
+          "time": 206.48,
+          "src": "media/slides/ch16_017.webp",
+          "title": "Отличный стрелок"
+        },
+        {
+          "time": 253.52,
+          "src": "media/slides/ch16_018.webp",
+          "title": "Тридцать фунтов золотом"
+        },
+        {
+          "time": 264.2,
+          "src": "media/slides/ch16_019.webp",
+          "title": "Миссис Элфинстон ждёт Джорджа"
+        },
+        {
+          "time": 277.88,
+          "src": "media/slides/ch16_020.webp",
+          "title": "Человек во фраке"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Раздел 17. Дорога у Барнета",
+      "shortTitle": "Дорога у Барнета",
+      "duration": 307.32,
+      "audio": "media/chapters/ch17.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch17_001.webp",
+          "title": "Дымка над Барнетом"
+        },
+        {
+          "time": 16.84,
+          "src": "media/slides/ch17_002.webp",
+          "title": "Река людей"
+        },
+        {
+          "time": 26.08,
+          "src": "media/slides/ch17_003.webp",
+          "title": "Как горящий лес"
+        },
+        {
+          "time": 52.16,
+          "src": "media/slides/ch17_004.webp",
+          "title": "«Вечность, вечность!»"
+        },
+        {
+          "time": 68.84,
+          "src": "media/slides/ch17_005.webp",
+          "title": "Всё, что едет"
+        },
+        {
+          "time": 78.0,
+          "src": "media/slides/ch17_006.webp",
+          "title": "Лица толпы"
+        },
+        {
+          "time": 107.2,
+          "src": "media/slides/ch17_007.webp",
+          "title": "Девочка у забора"
+        },
+        {
+          "time": 117.84,
+          "src": "media/slides/ch17_008.webp",
+          "title": "«Эллен!»"
+        },
+        {
+          "time": 125.44,
+          "src": "media/slides/ch17_009.webp",
+          "title": "Лорд Гаррик"
+        },
+        {
+          "time": 148.52,
+          "src": "media/slides/ch17_010.webp",
+          "title": "Рассыпанное золото"
+        },
+        {
+          "time": 163.44,
+          "src": "media/slides/ch17_011.webp",
+          "title": "Под копытами"
+        },
+        {
+          "time": 173.44,
+          "src": "media/slides/ch17_012.webp",
+          "title": "Кулак с золотом"
+        },
+        {
+          "time": 216.88,
+          "src": "media/slides/ch17_013.webp",
+          "title": "Детское любопытство"
+        },
+        {
+          "time": 226.8,
+          "src": "media/slides/ch17_014.webp",
+          "title": "«Через этот ад»"
+        },
+        {
+          "time": 244.16,
+          "src": "media/slides/ch17_015.webp",
+          "title": "Снова в поток"
+        },
+        {
+          "time": 253.48,
+          "src": "media/slides/ch17_016.webp",
+          "title": "«Цельтесь лучше в лошадь»"
+        },
+        {
+          "time": 277.88,
+          "src": "media/slides/ch17_017.webp",
+          "title": "По течению"
+        },
+        {
+          "time": 286.68,
+          "src": "media/slides/ch17_018.webp",
+          "title": "Драка у воды"
+        },
+        {
+          "time": 290.72,
+          "src": "media/slides/ch17_019.webp",
+          "title": "Поезда без гудков"
+        },
+        {
+          "time": 296.84,
+          "src": "media/slides/ch17_020.webp",
+          "title": "Холодная ночь у дороги"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch18",
+      "number": 18,
+      "title": "Раздел 18. «Сын грома»",
+      "shortTitle": "«Сын грома»",
+      "duration": 324.37,
+      "audio": "media/chapters/ch18.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch18_001.webp",
+          "title": "С воздушного шара"
+        },
+        {
+          "time": 23.88,
+          "src": "media/slides/ch18_002.webp",
+          "title": "Переселение народов"
+        },
+        {
+          "time": 52.72,
+          "src": "media/slides/ch18_003.webp",
+          "title": "Чернильные кляксы"
+        },
+        {
+          "time": 60.92,
+          "src": "media/slides/ch18_004.webp",
+          "title": "Методичные марсиане"
+        },
+        {
+          "time": 72.16,
+          "src": "media/slides/ch18_005.webp",
+          "title": "Порванные провода"
+        },
+        {
+          "time": 80.28,
+          "src": "media/slides/ch18_006.webp",
+          "title": "Суда на Темзе"
+        },
+        {
+          "time": 107.84,
+          "src": "media/slides/ch18_007.webp",
+          "title": "Пони отбирают"
+        },
+        {
+          "time": 116.44,
+          "src": "media/slides/ch18_008.webp",
+          "title": "Море и корабли"
+        },
+        {
+          "time": 126.64,
+          "src": "media/slides/ch18_009.webp",
+          "title": "Миноносец на рейде"
+        },
+        {
+          "time": 140.56,
+          "src": "media/slides/ch18_010.webp",
+          "title": "Миссис Элфинстон боится моря"
+        },
+        {
+          "time": 154.08,
+          "src": "media/slides/ch18_011.webp",
+          "title": "Тридцать шесть фунтов"
+        },
+        {
+          "time": 181.6,
+          "src": "media/slides/ch18_012.webp",
+          "title": "Марсиане идут в море"
+        },
+        {
+          "time": 193.68,
+          "src": "media/slides/ch18_013.webp",
+          "title": "Лемех плуга"
+        },
+        {
+          "time": 210.0,
+          "src": "media/slides/ch18_014.webp",
+          "title": "Без единого выстрела"
+        },
+        {
+          "time": 217.36,
+          "src": "media/slides/ch18_015.webp",
+          "title": "Чёрный газ на воде"
+        },
+        {
+          "time": 227.4,
+          "src": "media/slides/ch18_016.webp",
+          "title": "Залп"
+        },
+        {
+          "time": 232.44,
+          "src": "media/slides/ch18_017.webp",
+          "title": "Пылающий таран"
+        },
+        {
+          "time": 247.2,
+          "src": "media/slides/ch18_018.webp",
+          "title": "«Два!»"
+        },
+        {
+          "time": 271.2,
+          "src": "media/slides/ch18_019.webp",
+          "title": "Броненосцы в дыму"
+        },
+        {
+          "time": 290.96,
+          "src": "media/slides/ch18_020.webp",
+          "title": "Зловещая тень"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch19",
+      "number": 19,
+      "title": "Раздел 19. Под пятой",
+      "shortTitle": "Под пятой",
+      "duration": 339.4,
+      "audio": "media/chapters/ch19.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch19_001.webp",
+          "title": "Пустой дом в Голлифорде"
+        },
+        {
+          "time": 43.08,
+          "src": "media/slides/ch19_002.webp",
+          "title": "Классная комната"
+        },
+        {
+          "time": 49.56,
+          "src": "media/slides/ch19_003.webp",
+          "title": "Каморка на чердаке"
+        },
+        {
+          "time": 55.12,
+          "src": "media/slides/ch19_004.webp",
+          "title": "Струя пара"
+        },
+        {
+          "time": 68.0,
+          "src": "media/slides/ch19_005.webp",
+          "title": "Чёрный снег"
+        },
+        {
+          "time": 97.36,
+          "src": "media/slides/ch19_006.webp",
+          "title": "Сборы в путь"
+        },
+        {
+          "time": 119.44,
+          "src": "media/slides/ch19_007.webp",
+          "title": "Как Помпеи"
+        },
+        {
+          "time": 131.36,
+          "src": "media/slides/ch19_008.webp",
+          "title": "Лани под каштанами"
+        },
+        {
+          "time": 141.12,
+          "src": "media/slides/ch19_009.webp",
+          "title": "Красные груды на реке"
+        },
+        {
+          "time": 152.12,
+          "src": "media/slides/ch19_010.webp",
+          "title": "Треножник над крышами"
+        },
+        {
+          "time": 156.76,
+          "src": "media/slides/ch19_011.webp",
+          "title": "Священник в сарае"
+        },
+        {
+          "time": 169.32,
+          "src": "media/slides/ch19_012.webp",
+          "title": "Корзина за спиной"
+        },
+        {
+          "time": 188.04,
+          "src": "media/slides/ch19_013.webp",
+          "title": "Ужас догадки"
+        },
+        {
+          "time": 218.4,
+          "src": "media/slides/ch19_014.webp",
+          "title": "Полями в ночи"
+        },
+        {
+          "time": 237.76,
+          "src": "media/slides/ch19_015.webp",
+          "title": "Топор и сыр"
+        },
+        {
+          "time": 250.56,
+          "src": "media/slides/ch19_016.webp",
+          "title": "Кладовая"
+        },
+        {
+          "time": 278.0,
+          "src": "media/slides/ch19_017.webp",
+          "title": "Ужин в тёмной кухне"
+        },
+        {
+          "time": 289.12,
+          "src": "media/slides/ch19_018.webp",
+          "title": "Зелёная вспышка"
+        },
+        {
+          "time": 304.12,
+          "src": "media/slides/ch19_019.webp",
+          "title": "Под завалом"
+        },
+        {
+          "time": 321.28,
+          "src": "media/slides/ch19_020.webp",
+          "title": "Пятый цилиндр"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch20",
+      "number": 20,
+      "title": "Раздел 20. Что мы видели из развалин",
+      "shortTitle": "Что мы видели из развалин",
+      "duration": 278.01,
+      "audio": "media/chapters/ch20.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch20_001.webp",
+          "title": "На краю воронки"
+        },
+        {
+          "time": 18.28,
+          "src": "media/slides/ch20_002.webp",
+          "title": "Треугольная щель"
+        },
+        {
+          "time": 32.84,
+          "src": "media/slides/ch20_003.webp",
+          "title": "Вид из щели"
+        },
+        {
+          "time": 37.52,
+          "src": "media/slides/ch20_004.webp",
+          "title": "Многорукая машина"
+        },
+        {
+          "time": 46.08,
+          "src": "media/slides/ch20_005.webp",
+          "title": "Как будто живая"
+        },
+        {
+          "time": 69.8,
+          "src": "media/slides/ch20_006.webp",
+          "title": "Марсиане в яме"
+        },
+        {
+          "time": 77.16,
+          "src": "media/slides/ch20_007.webp",
+          "title": "Лицо марсианина"
+        },
+        {
+          "time": 81.16,
+          "src": "media/slides/ch20_008.webp",
+          "title": "Ухо-перепонка"
+        },
+        {
+          "time": 93.48,
+          "src": "media/slides/ch20_009.webp",
+          "title": "Анатом за работой"
+        },
+        {
+          "time": 115.44,
+          "src": "media/slides/ch20_010.webp",
+          "title": "Он не мог смотреть"
+        },
+        {
+          "time": 123.16,
+          "src": "media/slides/ch20_011.webp",
+          "title": "Кролик, который мыслит"
+        },
+        {
+          "time": 149.28,
+          "src": "media/slides/ch20_012.webp",
+          "title": "Человек и печень"
+        },
+        {
+          "time": 157.44,
+          "src": "media/slides/ch20_013.webp",
+          "title": "Привезённая пища"
+        },
+        {
+          "time": 171.12,
+          "src": "media/slides/ch20_014.webp",
+          "title": "Шутливая статья"
+        },
+        {
+          "time": 186.52,
+          "src": "media/slides/ch20_015.webp",
+          "title": "Человек будущего"
+        },
+        {
+          "time": 223.16,
+          "src": "media/slides/ch20_016.webp",
+          "title": "Мозг без тела"
+        },
+        {
+          "time": 234.4,
+          "src": "media/slides/ch20_017.webp",
+          "title": "Философ и священник у щели"
+        },
+        {
+          "time": 245.28,
+          "src": "media/slides/ch20_018.webp",
+          "title": "Крестный ход из цилиндра"
+        },
+        {
+          "time": 255.2,
+          "src": "media/slides/ch20_019.webp",
+          "title": "В Британском музее"
+        },
+        {
+          "time": 266.76,
+          "src": "media/slides/ch20_020.webp",
+          "title": "Свои и чужие"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch21",
+      "number": 21,
+      "title": "Раздел 21. Машины без колеса",
+      "shortTitle": "Машины без колеса",
+      "duration": 282.92,
+      "audio": "media/chapters/ch21.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch21_001.webp",
+          "title": "Без сна"
+        },
+        {
+          "time": 23.88,
+          "src": "media/slides/ch21_002.webp",
+          "title": "Как муравьи"
+        },
+        {
+          "time": 47.6,
+          "src": "media/slides/ch21_003.webp",
+          "title": "Почкование"
+        },
+        {
+          "time": 61.36,
+          "src": "media/slides/ch21_004.webp",
+          "title": "Мир без микробов"
+        },
+        {
+          "time": 69.92,
+          "src": "media/slides/ch21_005.webp",
+          "title": "Капля под микроскопом"
+        },
+        {
+          "time": 99.08,
+          "src": "media/slides/ch21_006.webp",
+          "title": "Красная бахрома"
+        },
+        {
+          "time": 105.32,
+          "src": "media/slides/ch21_007.webp",
+          "title": "Красная трава у воды"
+        },
+        {
+          "time": 122.68,
+          "src": "media/slides/ch21_008.webp",
+          "title": "Молчаливая работа"
+        },
+        {
+          "time": 139.32,
+          "src": "media/slides/ch21_009.webp",
+          "title": "Статья против телепатии"
+        },
+        {
+          "time": 146.2,
+          "src": "media/slides/ch21_010.webp",
+          "title": "Без одежды"
+        },
+        {
+          "time": 154.96,
+          "src": "media/slides/ch21_011.webp",
+          "title": "Машины, как одежда"
+        },
+        {
+          "time": 161.44,
+          "src": "media/slides/ch21_012.webp",
+          "title": "Велосипед и зонт"
+        },
+        {
+          "time": 185.44,
+          "src": "media/slides/ch21_013.webp",
+          "title": "Ни одного колеса"
+        },
+        {
+          "time": 208.24,
+          "src": "media/slides/ch21_014.webp",
+          "title": "Мышцы из дисков"
+        },
+        {
+          "time": 216.88,
+          "src": "media/slides/ch21_015.webp",
+          "title": "Колесо и нога"
+        },
+        {
+          "time": 220.88,
+          "src": "media/slides/ch21_016.webp",
+          "title": "Живее хозяев"
+        },
+        {
+          "time": 245.88,
+          "src": "media/slides/ch21_017.webp",
+          "title": "Священник хватает за руку"
+        },
+        {
+          "time": 253.68,
+          "src": "media/slides/ch21_018.webp",
+          "title": "Одно место у щели"
+        },
+        {
+          "time": 257.68,
+          "src": "media/slides/ch21_019.webp",
+          "title": "Машина строит машину"
+        },
+        {
+          "time": 266.96,
+          "src": "media/slides/ch21_020.webp",
+          "title": "Землеройная машина"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch22",
+      "number": 22,
+      "title": "Раздел 22. Дни заточения",
+      "shortTitle": "Дни заточения",
+      "duration": 308.14,
+      "audio": "media/chapters/ch22.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch22_001.webp",
+          "title": "Второй треножник"
+        },
+        {
+          "time": 13.2,
+          "src": "media/slides/ch22_002.webp",
+          "title": "Драка у щели"
+        },
+        {
+          "time": 30.92,
+          "src": "media/slides/ch22_003.webp",
+          "title": "Невнятные монологи"
+        },
+        {
+          "time": 41.04,
+          "src": "media/slides/ch22_004.webp",
+          "title": "Ест больше"
+        },
+        {
+          "time": 47.72,
+          "src": "media/slides/ch22_005.webp",
+          "title": "Угрозы"
+        },
+        {
+          "time": 66.6,
+          "src": "media/slides/ch22_006.webp",
+          "title": "Признание"
+        },
+        {
+          "time": 108.28,
+          "src": "media/slides/ch22_007.webp",
+          "title": "Новые приспособления"
+        },
+        {
+          "time": 112.28,
+          "src": "media/slides/ch22_008.webp",
+          "title": "Аппарат-бидон"
+        },
+        {
+          "time": 128.08,
+          "src": "media/slides/ch22_009.webp",
+          "title": "Полоса алюминия"
+        },
+        {
+          "time": 141.28,
+          "src": "media/slides/ch22_010.webp",
+          "title": "Сотня полос"
+        },
+        {
+          "time": 164.12,
+          "src": "media/slides/ch22_011.webp",
+          "title": "Быстрые машины, медленные хозяева"
+        },
+        {
+          "time": 181.84,
+          "src": "media/slides/ch22_012.webp",
+          "title": "Священник отскакивает"
+        },
+        {
+          "time": 185.84,
+          "src": "media/slides/ch22_013.webp",
+          "title": "Зелёные вспышки и тени"
+        },
+        {
+          "time": 197.08,
+          "src": "media/slides/ch22_014.webp",
+          "title": "Клетка за спиной"
+        },
+        {
+          "time": 205.76,
+          "src": "media/slides/ch22_015.webp",
+          "title": "Человек с часовой цепочкой"
+        },
+        {
+          "time": 232.6,
+          "src": "media/slides/ch22_016.webp",
+          "title": "Зажав уши"
+        },
+        {
+          "time": 265.12,
+          "src": "media/slides/ch22_017.webp",
+          "title": "Трезвая оценка"
+        },
+        {
+          "time": 289.72,
+          "src": "media/slides/ch22_018.webp",
+          "title": "Подкоп топором"
+        },
+        {
+          "time": 293.72,
+          "src": "media/slides/ch22_019.webp",
+          "title": "Земля осела"
+        },
+        {
+          "time": 297.72,
+          "src": "media/slides/ch22_020.webp",
+          "title": "Лунная ночь и выстрелы"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch23",
+      "number": 23,
+      "title": "Раздел 23. Смерть священника",
+      "shortTitle": "Смерть священника",
+      "duration": 329.54,
+      "audio": "media/chapters/ch23.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch23_001.webp",
+          "title": "Бургундское в темноте"
+        },
+        {
+          "time": 19.12,
+          "src": "media/slides/ch23_002.webp",
+          "title": "Разбитая бутылка"
+        },
+        {
+          "time": 30.8,
+          "src": "media/slides/ch23_003.webp",
+          "title": "Пайки на десять дней"
+        },
+        {
+          "time": 37.8,
+          "src": "media/slides/ch23_004.webp",
+          "title": "Вечность в темноте"
+        },
+        {
+          "time": 92.28,
+          "src": "media/slides/ch23_005.webp",
+          "title": "Дикие сны"
+        },
+        {
+          "time": 102.68,
+          "src": "media/slides/ch23_006.webp",
+          "title": "Проповедь в развалинах"
+        },
+        {
+          "time": 113.04,
+          "src": "media/slides/ch23_007.webp",
+          "title": "Бедных смешивали с прахом"
+        },
+        {
+          "time": 153.6,
+          "src": "media/slides/ch23_008.webp",
+          "title": "Угроза закричать"
+        },
+        {
+          "time": 204.0,
+          "src": "media/slides/ch23_009.webp",
+          "title": "«Я должен свидетельствовать!»"
+        },
+        {
+          "time": 209.32,
+          "src": "media/slides/ch23_010.webp",
+          "title": "Секач на стене"
+        },
+        {
+          "time": 218.24,
+          "src": "media/slides/ch23_011.webp",
+          "title": "Рукояткой"
+        },
+        {
+          "time": 225.0,
+          "src": "media/slides/ch23_012.webp",
+          "title": "Упал ничком"
+        },
+        {
+          "time": 244.4,
+          "src": "media/slides/ch23_013.webp",
+          "title": "Щель закрылась"
+        },
+        {
+          "time": 253.4,
+          "src": "media/slides/ch23_014.webp",
+          "title": "Лицо за пластинкой"
+        },
+        {
+          "time": 263.72,
+          "src": "media/slides/ch23_015.webp",
+          "title": "Как связка ключей"
+        },
+        {
+          "time": 276.8,
+          "src": "media/slides/ch23_016.webp",
+          "title": "В угольном погребе"
+        },
+        {
+          "time": 289.24,
+          "src": "media/slides/ch23_017.webp",
+          "title": "Щеколда"
+        },
+        {
+          "time": 295.52,
+          "src": "media/slides/ch23_018.webp",
+          "title": "Хобот в темноте"
+        },
+        {
+          "time": 305.72,
+          "src": "media/slides/ch23_019.webp",
+          "title": "Кусок угля"
+        },
+        {
+          "time": 320.48,
+          "src": "media/slides/ch23_020.webp",
+          "title": "Десятый день во тьме"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch24",
+      "number": 24,
+      "title": "Раздел 24. Тишина",
+      "shortTitle": "Тишина",
+      "duration": 325.71,
+      "audio": "media/chapters/ch24.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch24_001.webp",
+          "title": "Пустая кладовая"
+        },
+        {
+          "time": 23.96,
+          "src": "media/slides/ch24_002.webp",
+          "title": "Скрипучий насос"
+        },
+        {
+          "time": 43.44,
+          "src": "media/slides/ch24_003.webp",
+          "title": "Красный свет"
+        },
+        {
+          "time": 64.4,
+          "src": "media/slides/ch24_004.webp",
+          "title": "Собачья морда"
+        },
+        {
+          "time": 80.68,
+          "src": "media/slides/ch24_005.webp",
+          "title": "«Пёсик!»"
+        },
+        {
+          "time": 115.6,
+          "src": "media/slides/ch24_006.webp",
+          "title": "Вороны в яме"
+        },
+        {
+          "time": 125.0,
+          "src": "media/slides/ch24_007.webp",
+          "title": "На вершине развалин"
+        },
+        {
+          "time": 132.44,
+          "src": "media/slides/ch24_008.webp",
+          "title": "Пейзаж другой планеты"
+        },
+        {
+          "time": 147.68,
+          "src": "media/slides/ch24_009.webp",
+          "title": "Тощая кошка"
+        },
+        {
+          "time": 166.84,
+          "src": "media/slides/ch24_010.webp",
+          "title": "Срытая нора"
+        },
+        {
+          "time": 182.0,
+          "src": "media/slides/ch24_011.webp",
+          "title": "Не царь Земли"
+        },
+        {
+          "time": 196.96,
+          "src": "media/slides/ch24_012.webp",
+          "title": "Морковь и луковицы"
+        },
+        {
+          "time": 206.52,
+          "src": "media/slides/ch24_013.webp",
+          "title": "Кровавые сталактиты"
+        },
+        {
+          "time": 225.92,
+          "src": "media/slides/ch24_014.webp",
+          "title": "Алая трясина"
+        },
+        {
+          "time": 230.2,
+          "src": "media/slides/ch24_015.webp",
+          "title": "Металлический вкус"
+        },
+        {
+          "time": 235.2,
+          "src": "media/slides/ch24_016.webp",
+          "title": "Трава гибнет"
+        },
+        {
+          "time": 272.44,
+          "src": "media/slides/ch24_017.webp",
+          "title": "Отощавшие собаки"
+        },
+        {
+          "time": 280.16,
+          "src": "media/slides/ch24_018.webp",
+          "title": "Молодая картошка"
+        },
+        {
+          "time": 284.16,
+          "src": "media/slides/ch24_019.webp",
+          "title": "Вид на Путни"
+        },
+        {
+          "time": 290.4,
+          "src": "media/slides/ch24_020.webp",
+          "title": "Последний человек"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch25",
+      "number": 25,
+      "title": "Раздел 25. Ночь на Путни-Хилле",
+      "shortTitle": "Ночь на Путни-Хилле",
+      "duration": 316.99,
+      "audio": "media/chapters/ch25.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch25_001.webp",
+          "title": "Гостиница на холме"
+        },
+        {
+          "time": 8.64,
+          "src": "media/slides/ch25_002.webp",
+          "title": "Ананасы и корка"
+        },
+        {
+          "time": 16.92,
+          "src": "media/slides/ch25_003.webp",
+          "title": "Впервые в постели"
+        },
+        {
+          "time": 23.24,
+          "src": "media/slides/ch25_004.webp",
+          "title": "Три мысли"
+        },
+        {
+          "time": 53.88,
+          "src": "media/slides/ch25_005.webp",
+          "title": "Суд над собой"
+        },
+        {
+          "time": 78.68,
+          "src": "media/slides/ch25_006.webp",
+          "title": "«Пусть читатель судит»"
+        },
+        {
+          "time": 127.44,
+          "src": "media/slides/ch25_007.webp",
+          "title": "Молитва в темноте"
+        },
+        {
+          "time": 138.24,
+          "src": "media/slides/ch25_008.webp",
+          "title": "Как крыса"
+        },
+        {
+          "time": 191.72,
+          "src": "media/slides/ch25_009.webp",
+          "title": "Тележка Томаса Лобба"
+        },
+        {
+          "time": 200.76,
+          "src": "media/slides/ch25_010.webp",
+          "title": "Колода у дороги"
+        },
+        {
+          "time": 224.68,
+          "src": "media/slides/ch25_011.webp",
+          "title": "Тоска по людям"
+        },
+        {
+          "time": 232.12,
+          "src": "media/slides/ch25_012.webp",
+          "title": "Головастики"
+        },
+        {
+          "time": 241.4,
+          "src": "media/slides/ch25_013.webp",
+          "title": "Взгляд из кустов"
+        },
+        {
+          "time": 245.4,
+          "src": "media/slides/ch25_014.webp",
+          "title": "Человек с тесаком"
+        },
+        {
+          "time": 269.04,
+          "src": "media/slides/ch25_015.webp",
+          "title": "«Это моя земля»"
+        },
+        {
+          "time": 284.52,
+          "src": "media/slides/ch25_016.webp",
+          "title": "Узнавание"
+        },
+        {
+          "time": 298.44,
+          "src": "media/slides/ch25_017.webp",
+          "title": "Рукопожатие"
+        },
+        {
+          "time": 304.6,
+          "src": "media/slides/ch25_018.webp",
+          "title": "«Вы совсем седой»"
+        },
+        {
+          "time": 309.0,
+          "src": "media/slides/ch25_019.webp",
+          "title": "Тень грача"
+        },
+        {
+          "time": 313.0,
+          "src": "media/slides/ch25_020.webp",
+          "title": "В кусты"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch26",
+      "number": 26,
+      "title": "Раздел 26. «С человечеством покончено»",
+      "shortTitle": "«С человечеством покончено»",
+      "duration": 291.07,
+      "audio": "media/chapters/ch26.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch26_001.webp",
+          "title": "Свет над Хэмпстедом"
+        },
+        {
+          "time": 13.72,
+          "src": "media/slides/ch26_002.webp",
+          "title": "Летательная машина"
+        },
+        {
+          "time": 17.72,
+          "src": "media/slides/ch26_003.webp",
+          "title": "На четвереньках"
+        },
+        {
+          "time": 42.2,
+          "src": "media/slides/ch26_004.webp",
+          "title": "«Мы разбиты»"
+        },
+        {
+          "time": 57.0,
+          "src": "media/slides/ch26_005.webp",
+          "title": "Величайшая держава"
+        },
+        {
+          "time": 83.72,
+          "src": "media/slides/ch26_006.webp",
+          "title": "Люди и муравьи"
+        },
+        {
+          "time": 98.68,
+          "src": "media/slides/ch26_007.webp",
+          "title": "Съедобные муравьи"
+        },
+        {
+          "time": 130.28,
+          "src": "media/slides/ch26_008.webp",
+          "title": "Как воробей у человека"
+        },
+        {
+          "time": 136.92,
+          "src": "media/slides/ch26_009.webp",
+          "title": "Тот, у кого были деньги"
+        },
+        {
+          "time": 158.52,
+          "src": "media/slides/ch26_010.webp",
+          "title": "Клетки"
+        },
+        {
+          "time": 177.48,
+          "src": "media/slides/ch26_011.webp",
+          "title": "Игра проиграна"
+        },
+        {
+          "time": 182.8,
+          "src": "media/slides/ch26_012.webp",
+          "title": "«К чему жить?»"
+        },
+        {
+          "time": 188.2,
+          "src": "media/slides/ch26_013.webp",
+          "title": "Концертов не будет"
+        },
+        {
+          "time": 193.72,
+          "src": "media/slides/ch26_014.webp",
+          "title": "Академия искусств"
+        },
+        {
+          "time": 198.04,
+          "src": "media/slides/ch26_015.webp",
+          "title": "Ресторан с закусками"
+        },
+        {
+          "time": 202.16,
+          "src": "media/slides/ch26_016.webp",
+          "title": "Горошек ножом"
+        },
+        {
+          "time": 239.16,
+          "src": "media/slides/ch26_017.webp",
+          "title": "Откормленный бык"
+        },
+        {
+          "time": 247.72,
+          "src": "media/slides/ch26_018.webp",
+          "title": "«Я буду жить»"
+        },
+        {
+          "time": 267.48,
+          "src": "media/slides/ch26_019.webp",
+          "title": "«Да вы настоящий человек!»"
+        },
+        {
+          "time": 273.16,
+          "src": "media/slides/ch26_020.webp",
+          "title": "Глаза вспыхнули"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch27",
+      "number": 27,
+      "title": "Раздел 27. Под землёй",
+      "shortTitle": "Под землёй",
+      "duration": 324.68,
+      "audio": "media/chapters/ch27.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch27_001.webp",
+          "title": "«Вы худой, щуплый»"
+        },
+        {
+          "time": 28.92,
+          "src": "media/slides/ch27_002.webp",
+          "title": "Клерки бегут на поезд"
+        },
+        {
+          "time": 38.56,
+          "src": "media/slides/ch27_003.webp",
+          "title": "Вечер дома"
+        },
+        {
+          "time": 51.76,
+          "src": "media/slides/ch27_004.webp",
+          "title": "Ад для кроликов"
+        },
+        {
+          "time": 57.44,
+          "src": "media/slides/ch27_005.webp",
+          "title": "Чистые клетки"
+        },
+        {
+          "time": 81.32,
+          "src": "media/slides/ch27_006.webp",
+          "title": "Псалмы в клетке"
+        },
+        {
+          "time": 87.48,
+          "src": "media/slides/ch27_007.webp",
+          "title": "«Ни один человек…»"
+        },
+        {
+          "time": 104.76,
+          "src": "media/slides/ch27_008.webp",
+          "title": "Философ и солдат"
+        },
+        {
+          "time": 152.4,
+          "src": "media/slides/ch27_009.webp",
+          "title": "Большие дикие крысы"
+        },
+        {
+          "time": 159.56,
+          "src": "media/slides/ch27_010.webp",
+          "title": "Канализация Лондона"
+        },
+        {
+          "time": 163.56,
+          "src": "media/slides/ch27_011.webp",
+          "title": "Туннель метро"
+        },
+        {
+          "time": 173.36,
+          "src": "media/slides/ch27_012.webp",
+          "title": "Слабых будем выбрасывать"
+        },
+        {
+          "time": 203.68,
+          "src": "media/slides/ch27_013.webp",
+          "title": "Крикет на развалинах"
+        },
+        {
+          "time": 238.52,
+          "src": "media/slides/ch27_014.webp",
+          "title": "Не романы и стишки"
+        },
+        {
+          "time": 243.88,
+          "src": "media/slides/ch27_015.webp",
+          "title": "Британский музей"
+        },
+        {
+          "time": 266.2,
+          "src": "media/slides/ch27_016.webp",
+          "title": "Безвредные черви"
+        },
+        {
+          "time": 271.36,
+          "src": "media/slides/ch27_017.webp",
+          "title": "Рука на плече"
+        },
+        {
+          "time": 275.36,
+          "src": "media/slides/ch27_018.webp",
+          "title": "Люди в треножниках"
+        },
+        {
+          "time": 296.56,
+          "src": "media/slides/ch27_019.webp",
+          "title": "«Человек снова овладевает Землёй!»"
+        },
+        {
+          "time": 310.52,
+          "src": "media/slides/ch27_020.webp",
+          "title": "Скорчившись в кустах"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch28",
+      "number": 28,
+      "title": "Раздел 28. «Нельзя же всё время работать»",
+      "shortTitle": "«Нельзя же всё время работать»",
+      "duration": 313.28,
+      "audio": "media/chapters/ch28.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch28_001.webp",
+          "title": "Логово"
+        },
+        {
+          "time": 18.8,
+          "src": "media/slides/ch28_002.webp",
+          "title": "Пропасть между мечтой и делом"
+        },
+        {
+          "time": 32.32,
+          "src": "media/slides/ch28_003.webp",
+          "title": "Тачка с землёй"
+        },
+        {
+          "time": 42.96,
+          "src": "media/slides/ch28_004.webp",
+          "title": "Расчёты"
+        },
+        {
+          "time": 57.52,
+          "src": "media/slides/ch28_005.webp",
+          "title": "«Надо малость передохнуть»"
+        },
+        {
+          "time": 81.04,
+          "src": "media/slides/ch28_006.webp",
+          "title": "«Нельзя же всё время работать»"
+        },
+        {
+          "time": 101.68,
+          "src": "media/slides/ch28_007.webp",
+          "title": "На крыше"
+        },
+        {
+          "time": 105.68,
+          "src": "media/slides/ch28_008.webp",
+          "title": "Красные вьюны у дворца"
+        },
+        {
+          "time": 116.56,
+          "src": "media/slides/ch28_009.webp",
+          "title": "Пляска на Риджент-стрит"
+        },
+        {
+          "time": 125.32,
+          "src": "media/slides/ch28_010.webp",
+          "title": "На рассвете"
+        },
+        {
+          "time": 153.2,
+          "src": "media/slides/ch28_011.webp",
+          "title": "Красноречие"
+        },
+        {
+          "time": 173.84,
+          "src": "media/slides/ch28_012.webp",
+          "title": "Сигары"
+        },
+        {
+          "time": 190.48,
+          "src": "media/slides/ch28_013.webp",
+          "title": "Шампанское и мозоли"
+        },
+        {
+          "time": 195.76,
+          "src": "media/slides/ch28_014.webp",
+          "title": "Юкр на лондонские приходы"
+        },
+        {
+          "time": 206.16,
+          "src": "media/slides/ch28_015.webp",
+          "title": "Шахматы при лампе"
+        },
+        {
+          "time": 224.56,
+          "src": "media/slides/ch28_016.webp",
+          "title": "Пьяный тост"
+        },
+        {
+          "time": 237.96,
+          "src": "media/slides/ch28_017.webp",
+          "title": "Светящаяся трава"
+        },
+        {
+          "time": 251.68,
+          "src": "media/slides/ch28_018.webp",
+          "title": "Сознание просыпается"
+        },
+        {
+          "time": 267.44,
+          "src": "media/slides/ch28_019.webp",
+          "title": "Отброшенная сигара"
+        },
+        {
+          "time": 309.28,
+          "src": "media/slides/ch28_020.webp",
+          "title": "Луна над Лондоном"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch29",
+      "number": 29,
+      "title": "Раздел 29. Мёртвый Лондон",
+      "shortTitle": "Мёртвый Лондон",
+      "duration": 346.96,
+      "audio": "media/chapters/ch29.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch29_001.webp",
+          "title": "Мост в красной траве"
+        },
+        {
+          "time": 12.84,
+          "src": "media/slides/ch29_002.webp",
+          "title": "Мертвецки пьяный"
+        },
+        {
+          "time": 20.36,
+          "src": "media/slides/ch29_003.webp",
+          "title": "Чёрная пыль"
+        },
+        {
+          "time": 35.96,
+          "src": "media/slides/ch29_004.webp",
+          "title": "Как обычное воскресенье"
+        },
+        {
+          "time": 52.04,
+          "src": "media/slides/ch29_005.webp",
+          "title": "Золото на мостовой"
+        },
+        {
+          "time": 56.52,
+          "src": "media/slides/ch29_006.webp",
+          "title": "Разграбленные лавки"
+        },
+        {
+          "time": 93.84,
+          "src": "media/slides/ch29_007.webp",
+          "title": "«Улла… улла…»"
+        },
+        {
+          "time": 113.12,
+          "src": "media/slides/ch29_008.webp",
+          "title": "Омнибус у парка"
+        },
+        {
+          "time": 131.08,
+          "src": "media/slides/ch29_009.webp",
+          "title": "Город мёртвых"
+        },
+        {
+          "time": 146.36,
+          "src": "media/slides/ch29_010.webp",
+          "title": "Сон на чёрном диване"
+        },
+        {
+          "time": 155.52,
+          "src": "media/slides/ch29_011.webp",
+          "title": "Колпак над деревьями"
+        },
+        {
+          "time": 191.12,
+          "src": "media/slides/ch29_012.webp",
+          "title": "Свора собак"
+        },
+        {
+          "time": 198.28,
+          "src": "media/slides/ch29_013.webp",
+          "title": "Механический Самсон"
+        },
+        {
+          "time": 246.56,
+          "src": "media/slides/ch29_014.webp",
+          "title": "Второй неподвижный"
+        },
+        {
+          "time": 253.96,
+          "src": "media/slides/ch29_015.webp",
+          "title": "Тишина, как удар грома"
+        },
+        {
+          "time": 284.48,
+          "src": "media/slides/ch29_016.webp",
+          "title": "Окна как глазницы"
+        },
+        {
+          "time": 293.28,
+          "src": "media/slides/ch29_017.webp",
+          "title": "Бегство от молчания"
+        },
+        {
+          "time": 297.64,
+          "src": "media/slides/ch29_018.webp",
+          "title": "Извозчичья будка"
+        },
+        {
+          "time": 305.36,
+          "src": "media/slides/ch29_019.webp",
+          "title": "Третий на холме"
+        },
+        {
+          "time": 322.12,
+          "src": "media/slides/ch29_020.webp",
+          "title": "Навстречу титану"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch30",
+      "number": 30,
+      "title": "Раздел 30. Примроз-Хилл",
+      "shortTitle": "Примроз-Хилл",
+      "duration": 331.21,
+      "audio": "media/chapters/ch30.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch30_001.webp",
+          "title": "Птицы над колпаком"
+        },
+        {
+          "time": 11.2,
+          "src": "media/slides/ch30_002.webp",
+          "title": "Вброд по красной траве"
+        },
+        {
+          "time": 17.16,
+          "src": "media/slides/ch30_003.webp",
+          "title": "Редут на холме"
+        },
+        {
+          "time": 41.04,
+          "src": "media/slides/ch30_004.webp",
+          "title": "Дряблые клочья"
+        },
+        {
+          "time": 46.96,
+          "src": "media/slides/ch30_005.webp",
+          "title": "На гребне вала"
+        },
+        {
+          "time": 57.12,
+          "src": "media/slides/ch30_006.webp",
+          "title": "Мёртвые!"
+        },
+        {
+          "time": 75.84,
+          "src": "media/slides/ch30_007.webp",
+          "title": "Ничтожнейшие твари"
+        },
+        {
+          "time": 103.04,
+          "src": "media/slides/ch30_008.webp",
+          "title": "Древняя борьба"
+        },
+        {
+          "time": 146.48,
+          "src": "media/slides/ch30_009.webp",
+          "title": "Право жить на Земле"
+        },
+        {
+          "time": 179.2,
+          "src": "media/slides/ch30_010.webp",
+          "title": "Пятьдесят мёртвых"
+        },
+        {
+          "time": 188.12,
+          "src": "media/slides/ch30_011.webp",
+          "title": "Поражение Сеннахерима"
+        },
+        {
+          "time": 219.92,
+          "src": "media/slides/ch30_012.webp",
+          "title": "Машины встречают солнце"
+        },
+        {
+          "time": 228.68,
+          "src": "media/slides/ch30_013.webp",
+          "title": "Летательная машина"
+        },
+        {
+          "time": 236.32,
+          "src": "media/slides/ch30_014.webp",
+          "title": "Последний сигнал"
+        },
+        {
+          "time": 246.08,
+          "src": "media/slides/ch30_015.webp",
+          "title": "Великий отец городов"
+        },
+        {
+          "time": 267.24,
+          "src": "media/slides/ch30_016.webp",
+          "title": "Купол с пробоиной"
+        },
+        {
+          "time": 278.24,
+          "src": "media/slides/ch30_017.webp",
+          "title": "Почти слёзы"
+        },
+        {
+          "time": 292.6,
+          "src": "media/slides/ch30_018.webp",
+          "title": "Стук молотков"
+        },
+        {
+          "time": 296.6,
+          "src": "media/slides/ch30_019.webp",
+          "title": "Руки к небу"
+        },
+        {
+          "time": 307.4,
+          "src": "media/slides/ch30_020.webp",
+          "title": "Никогда не возвратится"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch31",
+      "number": 31,
+      "title": "Раздел 31. На обломках прошлого",
+      "shortTitle": "На обломках прошлого",
+      "duration": 353.25,
+      "audio": "media/chapters/ch31.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch31_001.webp",
+          "title": "Провал в памяти"
+        },
+        {
+          "time": 21.68,
+          "src": "media/slides/ch31_002.webp",
+          "title": "Телеграмма в Париж"
+        },
+        {
+          "time": 30.6,
+          "src": "media/slides/ch31_003.webp",
+          "title": "Иллюминации"
+        },
+        {
+          "time": 37.16,
+          "src": "media/slides/ch31_004.webp",
+          "title": "Колокола по всей Англии"
+        },
+        {
+          "time": 42.32,
+          "src": "media/slides/ch31_005.webp",
+          "title": "Корабли с хлебом"
+        },
+        {
+          "time": 56.72,
+          "src": "media/slides/ch31_006.webp",
+          "title": "«Последний человек!»"
+        },
+        {
+          "time": 68.72,
+          "src": "media/slides/ch31_007.webp",
+          "title": "Добрые люди"
+        },
+        {
+          "time": 84.2,
+          "src": "media/slides/ch31_008.webp",
+          "title": "Муравейник"
+        },
+        {
+          "time": 108.32,
+          "src": "media/slides/ch31_009.webp",
+          "title": "Прощание"
+        },
+        {
+          "time": 119.84,
+          "src": "media/slides/ch31_010.webp",
+          "title": "Насмешливо яркий день"
+        },
+        {
+          "time": 148.88,
+          "src": "media/slides/ch31_011.webp",
+          "title": "Хлеб из Франции"
+        },
+        {
+          "time": 161.64,
+          "src": "media/slides/ch31_012.webp",
+          "title": "Газета на красной траве"
+        },
+        {
+          "time": 205.52,
+          "src": "media/slides/ch31_013.webp",
+          "title": "Клерки и землекопы"
+        },
+        {
+          "time": 217.04,
+          "src": "media/slides/ch31_014.webp",
+          "title": "Флаг над цилиндром"
+        },
+        {
+          "time": 233.76,
+          "src": "media/slides/ch31_015.webp",
+          "title": "Двуколка в зарослях"
+        },
+        {
+          "time": 241.64,
+          "src": "media/slides/ch31_016.webp",
+          "title": "Дверь хлопает на ветру"
+        },
+        {
+          "time": 260.24,
+          "src": "media/slides/ch31_017.webp",
+          "title": "Недописанная статья"
+        },
+        {
+          "time": 302.36,
+          "src": "media/slides/ch31_018.webp",
+          "title": "Пустая столовая"
+        },
+        {
+          "time": 333.32,
+          "src": "media/slides/ch31_019.webp",
+          "title": "Голос из сада"
+        },
+        {
+          "time": 345.52,
+          "src": "media/slides/ch31_020.webp",
+          "title": "«Я знала… знала…»"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch32",
+      "number": 32,
+      "title": "Раздел 32. Эпилог",
+      "shortTitle": "Эпилог",
+      "duration": 357.34,
+      "audio": "media/chapters/ch32.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch32_001.webp",
+          "title": "Кабинет философа"
+        },
+        {
+          "time": 7.4,
+          "src": "media/slides/ch32_002.webp",
+          "title": "Бактерии под стеклом"
+        },
+        {
+          "time": 13.64,
+          "src": "media/slides/ch32_003.webp",
+          "title": "Без похорон"
+        },
+        {
+          "time": 39.04,
+          "src": "media/slides/ch32_004.webp",
+          "title": "Взрыв в лаборатории"
+        },
+        {
+          "time": 53.08,
+          "src": "media/slides/ch32_005.webp",
+          "title": "Экземпляр в спирте"
+        },
+        {
+          "time": 73.44,
+          "src": "media/slides/ch32_006.webp",
+          "title": "Наблюдение за Марсом"
+        },
+        {
+          "time": 79.08,
+          "src": "media/slides/ch32_007.webp",
+          "title": "След на Венере"
+        },
+        {
+          "time": 87.88,
+          "src": "media/slides/ch32_008.webp",
+          "title": "Небезопасное убежище"
+        },
+        {
+          "time": 100.36,
+          "src": "media/slides/ch32_009.webp",
+          "title": "Единое человечество"
+        },
+        {
+          "time": 142.88,
+          "src": "media/slides/ch32_010.webp",
+          "title": "Остывающая Земля"
+        },
+        {
+          "time": 146.88,
+          "src": "media/slides/ch32_011.webp",
+          "title": "Нить жизни"
+        },
+        {
+          "time": 155.64,
+          "src": "media/slides/ch32_012.webp",
+          "title": "Парник солнечной системы"
+        },
+        {
+          "time": 171.96,
+          "src": "media/slides/ch32_013.webp",
+          "title": "Им, а не нам"
+        },
+        {
+          "time": 226.52,
+          "src": "media/slides/ch32_014.webp",
+          "title": "Долина в пламени"
+        },
+        {
+          "time": 232.88,
+          "src": "media/slides/ch32_015.webp",
+          "title": "Призрачная дорога"
+        },
+        {
+          "time": 247.76,
+          "src": "media/slides/ch32_016.webp",
+          "title": "Гальванизированный труп"
+        },
+        {
+          "time": 260.6,
+          "src": "media/slides/ch32_017.webp",
+          "title": "Машина на Примроз-Хилле"
+        },
+        {
+          "time": 268.64,
+          "src": "media/slides/ch32_018.webp",
+          "title": "Вид на город в дымке"
+        },
+        {
+          "time": 300.2,
+          "src": "media/slides/ch32_019.webp",
+          "title": "Рука в руке"
+        },
+        {
+          "time": 304.76,
+          "src": "media/slides/ch32_020.webp",
+          "title": "Кто владыка мира?"
+        }
+      ],
+      "questions": []
+    }
+  ]
+}

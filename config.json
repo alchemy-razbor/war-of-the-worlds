@@ -114,21 +114,31 @@
           "title": "Красная точка в зените"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 1,
+          "id": "q_c01_s00_0",
+          "shortsCode": "Круг 1",
           "time": 217.78,
-          "end": 231.68,
-          "title": "Почему эту книгу стоит разбирать: в чём её сила воздействия?"
+          "question": "Почему эту книгу стоит разбирать: в чём её сила воздействия?",
+          "anchor": "Вот здесь стоит задуматься. Не каждый текст, прочитанный вслух,",
+          "shortSrc": "media/shorts/circle_01.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 2,
+          "id": "q_c02_s00_1",
+          "shortsCode": "Круг 2",
           "time": 255.07,
-          "end": 264.48,
-          "title": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?"
+          "question": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?",
+          "anchor": "Три вопроса подряд. Зачем роману о войне такой эпиграф?",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch01",
@@ -239,25 +249,36 @@
           "title": "Маленькая заметка"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q_c03_s01_1",
+          "shortsCode": "Круг 3",
+          "time": 143.36,
+          "question": "Чего человечество боится больше всего — существ без эмоций?",
+          "anchor": "Остановимся на минуту. Какой портрет человека рисует Уэллс в",
+          "shortSrc": "media/shorts/circle_03.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_s01_2",
+          "shortsCode": "Круг 4",
+          "time": 183.14,
+          "question": "Что это за война и почему людям не за что воевать?",
+          "anchor": "Что это за война? Какой это тип войны, и",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
       "circles": [
         {
           "number": 49,
           "time": 28.22,
           "end": 34.7,
           "title": "Какой символ главный: треножник или микроскоп и бактерия?"
-        },
-        {
-          "number": 3,
-          "time": 143.36,
-          "end": 158.04,
-          "title": "Чего человечество боится больше всего — существ без эмоций?"
-        },
-        {
-          "number": 4,
-          "time": 183.14,
-          "end": 192.72,
-          "title": "Что это за война и почему людям не за что воевать?"
         },
         {
           "number": 36,
@@ -507,20 +528,31 @@
           "title": "Бочонок на фоне заката"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 6,
+          "id": "q_c06_s03_0",
+          "shortsCode": "Круг 6",
           "time": 61.52,
-          "end": 67.56,
-          "title": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?"
+          "question": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?",
+          "anchor": "Запомните эту мечту о монетах и манускрипте: мы вернёмся",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 5,
+          "id": "q_c05_s03_1",
+          "shortsCode": "Круг 5",
           "time": 232.32,
-          "end": 240.6,
-          "title": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?"
-        },
+          "question": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?",
+          "anchor": "Откуда этот страх и это отвращение? Ведь марсианин ещё",
+          "shortSrc": "media/shorts/circle_05.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": [
         {
           "number": 35,
           "time": 282.56,
@@ -638,27 +670,42 @@
           "title": "Разум и ужас"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 5,
+          "id": "q_c05_s04_0",
+          "shortsCode": "Круг 5",
           "time": 184.5,
-          "end": 197.02,
-          "title": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?"
+          "question": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?",
+          "anchor": "Делегация шла устанавливать контакт с разумными существами. В ней",
+          "shortSrc": "media/shorts/circle_05.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 6,
+          "id": "q_c06_s04_1",
+          "shortsCode": "Круг 6",
           "time": 237.16,
-          "end": 256.21,
-          "title": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?"
+          "question": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?",
+          "anchor": "Ещё днём рассказчик мечтал изучить монеты и манускрипты пришельцев.",
+          "shortSrc": "media/shorts/circle_06.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
         {
-          "number": 7,
+          "id": "q_c07_s04_2",
+          "shortsCode": "Круг 7",
           "time": 257.16,
-          "end": 274.02,
-          "title": "Свободен ли разум или он занят защитой от иррационального?"
+          "question": "Свободен ли разум или он занят защитой от иррационального?",
+          "anchor": "Вспомним, кто бежит по вереску, всхлипывая: автор статьи о",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch05",
@@ -769,25 +816,36 @@
           "title": "Последний мирный вечер"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 7,
+          "id": "q_c07_s05_0",
+          "shortsCode": "Круг 7",
           "time": 165.3,
-          "end": 184.06,
-          "title": "Свободен ли разум или он занят защитой от иррационального?"
+          "question": "Свободен ли разум или он занят защитой от иррационального?",
+          "anchor": "Как быстро ум возвращается к привычному! Пять минут назад",
+          "shortSrc": "media/shorts/circle_07.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
+        {
+          "id": "q_c04_s05_2",
+          "shortsCode": "Круг 4",
+          "time": 280.6,
+          "question": "Что это за война и почему людям не за что воевать?",
+          "anchor": "Птица с острова Маврикий — это додо, тот самый",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": [
         {
           "number": 43,
           "time": 208.37,
           "end": 218.84,
           "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
-        },
-        {
-          "number": 4,
-          "time": 280.6,
-          "end": 296.06,
-          "title": "Что это за война и почему людям не за что воевать?"
         },
         {
           "number": 49,
@@ -906,7 +964,19 @@
           "title": "«Даже не грех»"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q_c09_s06_3",
+          "shortsCode": "Круг 9",
+          "time": 291.44,
+          "question": "Откуда военная лихорадка «раздавить, пока не укусило»?",
+          "anchor": "Солдат сам ставит вопрос о грехе — и тут",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
       "circles": [
         {
           "number": 39,
@@ -925,12 +995,6 @@
           "time": 235.04,
           "end": 245.74,
           "title": "Почему беда приходит в цветущем июне и куда пропадает время?"
-        },
-        {
-          "number": 9,
-          "time": 291.44,
-          "end": 301.18,
-          "title": "Откуда военная лихорадка «раздавить, пока не укусило»?"
         }
       ]
     },
@@ -1043,14 +1107,20 @@
           "title": "Второй холм в дыму"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 9,
+          "id": "q_c09_s07_0",
+          "shortsCode": "Круг 9",
           "time": 65.49,
-          "end": 76.77,
-          "title": "Откуда военная лихорадка «раздавить, пока не укусило»?"
-        },
+          "question": "Откуда военная лихорадка «раздавить, пока не укусило»?",
+          "anchor": "Ещё вчера этот человек бежал по вереску, всхлипывая, как",
+          "shortSrc": "media/shorts/circle_09.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": [
         {
           "number": 43,
           "time": 135.13,
@@ -1704,25 +1774,36 @@
           "title": "Тропинка на север"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 2,
+          "id": "q_c02_s12_0",
+          "shortsCode": "Круг 2",
           "time": 270.64,
-          "end": 290.26,
-          "title": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?"
+          "question": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?",
+          "anchor": "Вспомним ответ рассказчика: на вопрос «кто они?» он ответил",
+          "shortSrc": "media/shorts/circle_02.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         },
+        {
+          "id": "q_c10_s12_2",
+          "shortsCode": "Круг 10",
+          "time": 291.02,
+          "question": "Чья вера настоящая — священника или философа?",
+          "anchor": "Остановимся на минуту. Почему священник у Уэллса показан слабым",
+          "shortSrc": "media/shorts/circle_10.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": [
         {
           "number": 32,
           "time": 270.64,
           "end": 290.26,
           "title": "Что такое сакральное?"
-        },
-        {
-          "number": 10,
-          "time": 291.02,
-          "end": 318.74,
-          "title": "Чья вера настоящая — священника или философа?"
         },
         {
           "number": 38,
@@ -2103,14 +2184,20 @@
           "title": "Газ на улицах Ричмонда"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 4,
+          "id": "q_c04_s15_0",
+          "shortsCode": "Круг 4",
           "time": 248.7,
-          "end": 267.62,
-          "title": "Что это за война и почему людям не за что воевать?"
-        },
+          "question": "Что это за война и почему людям не за что воевать?",
+          "anchor": "Сначала люди сравнивают себя с потревоженным ульем. Потом рассказчик",
+          "shortSrc": "media/shorts/circle_04.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": [
         {
           "number": 17,
           "time": 299.74,
@@ -2758,7 +2845,19 @@
           "title": "Свои и чужие"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q_c08_s20_3",
+          "shortsCode": "Круг 8",
+          "time": 252.86,
+          "question": "Кто для нас чужой?",
+          "anchor": "А теперь мысленный опыт. Представьте, что крышка цилиндра отвинчивается",
+          "shortSrc": "media/shorts/circle_08.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
       "circles": [
         {
           "number": 45,
@@ -2777,12 +2876,6 @@
           "time": 230.92,
           "end": 251.92,
           "title": "Что такое чистый разум без этики, каким его видят из развалин?"
-        },
-        {
-          "number": 8,
-          "time": 252.86,
-          "end": 277.66,
-          "title": "Кто для нас чужой?"
         }
       ]
     },

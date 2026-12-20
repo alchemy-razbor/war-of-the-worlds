@@ -397,14 +397,20 @@
           "title": "Газетчик у калитки"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 27,
+          "id": "q_c27_ch02_0",
+          "shortsCode": "Круг 27",
           "time": 126.31,
-          "end": 132.93,
-          "title": "Что значит недописанная фраза статьи?"
-        },
+          "question": "Что значит недописанная фраза статьи?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_27.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
+        }
+      ],
+      "circles": [
         {
           "number": 49,
           "time": 270.81,
@@ -4250,6 +4256,17 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c26_ch29_1",
+          "shortsCode": "Круг 26",
+          "time": 325.5,
+          "question": "Зачем жить без цивилизации: что значит мёртвый Лондон?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_26.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 21
         }
       ],
       "circles": [
@@ -4264,12 +4281,6 @@
           "time": 230.38,
           "end": 244.92,
           "title": "Чем викарий у обедни отличается от обезумевшего священника?"
-        },
-        {
-          "number": 26,
-          "time": 325.5,
-          "end": 346.3,
-          "title": "Зачем жить без цивилизации: что значит мёртвый Лондон?"
         }
       ]
     },
@@ -4525,7 +4536,19 @@
           "title": "«Я знала… знала…»"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q_c27_ch31_0",
+          "shortsCode": "Круг 27",
+          "time": 289.65,
+          "question": "Что значит недописанная фраза статьи?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_27.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
       "circles": [
         {
           "number": 47,
@@ -4544,12 +4567,6 @@
           "time": 186.25,
           "end": 202.57,
           "title": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?"
-        },
-        {
-          "number": 27,
-          "time": 289.65,
-          "end": 301.99,
-          "title": "Что значит недописанная фраза статьи?"
         }
       ]
     },
@@ -4673,6 +4690,50 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c28_ch32_1",
+          "shortsCode": "Круг 28",
+          "time": 118.12,
+          "question": "Что дало человечеству вторжение?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_28.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 9
+        },
+        {
+          "id": "q_c29_ch32_2",
+          "shortsCode": "Круг 29",
+          "time": 176.04,
+          "question": "Придётся ли нам самим стать марсианами: вид или цивилизация?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_29.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 29
+        },
+        {
+          "id": "q_c30_ch32_3",
+          "shortsCode": "Круг 30",
+          "time": 176.04,
+          "question": "Как сформулировать главную дилемму и какие на неё есть ответы?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_30.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 29
+        },
+        {
+          "id": "q_c31_ch32_4",
+          "shortsCode": "Круг 31",
+          "time": 206.26,
+          "question": "Решают ли дилемму религия и бессмертие?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_31.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
       ],
       "circles": [
@@ -4681,30 +4742,6 @@
           "time": 59.82,
           "end": 69.38,
           "title": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?"
-        },
-        {
-          "number": 28,
-          "time": 118.12,
-          "end": 126.96,
-          "title": "Что дало человечеству вторжение?"
-        },
-        {
-          "number": 29,
-          "time": 176.04,
-          "end": 205.34,
-          "title": "Придётся ли нам самим стать марсианами: вид или цивилизация?"
-        },
-        {
-          "number": 30,
-          "time": 176.04,
-          "end": 205.34,
-          "title": "Как сформулировать главную дилемму и какие на неё есть ответы?"
-        },
-        {
-          "number": 31,
-          "time": 206.26,
-          "end": 220.38,
-          "title": "Решают ли дилемму религия и бессмертие?"
         },
         {
           "number": 40,

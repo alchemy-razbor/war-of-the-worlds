@@ -251,6 +251,17 @@
       ],
       "questions": [
         {
+          "id": "q_c49_ch01_2",
+          "shortsCode": "Круг 49",
+          "time": 28.22,
+          "question": "Какой символ главный: треножник или микроскоп и бактерия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_49.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 6
+        },
+        {
           "id": "q_c03_s01_1",
           "shortsCode": "Круг 3",
           "time": 143.36,
@@ -271,22 +282,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 49,
-          "time": 28.22,
-          "end": 34.7,
-          "title": "Какой символ главный: треножник или микроскоп и бактерия?"
         },
         {
-          "number": 36,
+          "id": "q_c36_ch01_3",
+          "shortsCode": "Круг 36",
           "time": 218.56,
-          "end": 229.56,
-          "title": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?"
+          "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 11
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch02",
@@ -408,22 +417,31 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 7
-        }
-      ],
-      "circles": [
-        {
-          "number": 49,
-          "time": 270.81,
-          "end": 284.65,
-          "title": "Какой символ главный: треножник или микроскоп и бактерия?"
         },
         {
-          "number": 46,
+          "id": "q_c49_ch02_1",
+          "shortsCode": "Круг 49",
+          "time": 270.81,
+          "question": "Какой символ главный: треножник или микроскоп и бактерия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_49.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
+        },
+        {
+          "id": "q_c46_ch02_2",
+          "shortsCode": "Круг 46",
           "time": 296.25,
-          "end": 308.57,
-          "title": "Почему у главных героев нет имён, а у случайных людей есть?"
+          "question": "Почему у главных героев нет имён, а у случайных людей есть?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch03",
@@ -556,16 +574,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c35_ch03_2",
+          "shortsCode": "Круг 35",
+          "time": 282.56,
+          "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
       ],
-      "circles": [
-        {
-          "number": 35,
-          "time": 282.56,
-          "end": 296.52,
-          "title": "Можно ли доверять рассказчику как свидетелю самого себя?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch04",
@@ -835,6 +857,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c43_ch05_2",
+          "shortsCode": "Круг 43",
+          "time": 208.37,
+          "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
+        },
+        {
           "id": "q_c04_s05_2",
           "shortsCode": "Круг 4",
           "time": 280.6,
@@ -844,22 +877,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 43,
-          "time": 208.37,
-          "end": 218.84,
-          "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
         },
         {
-          "number": 49,
+          "id": "q_c49_ch05_3",
+          "shortsCode": "Круг 49",
           "time": 304.26,
-          "end": 316.02,
-          "title": "Какой символ главный: треножник или микроскоп и бактерия?"
+          "question": "Какой символ главный: треножник или микроскоп и бактерия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_49.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch06",
@@ -972,6 +1003,39 @@
       ],
       "questions": [
         {
+          "id": "q_c39_ch06_1",
+          "shortsCode": "Круг 39",
+          "time": 42.4,
+          "question": "Как газеты и слухи то глушат, то раздувают панику?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
+        },
+        {
+          "id": "q_c48_ch06_2",
+          "shortsCode": "Круг 48",
+          "time": 168.24,
+          "question": "Как кончаются главы и почему это так действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_48.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
+        },
+        {
+          "id": "q_c47_ch06_3",
+          "shortsCode": "Круг 47",
+          "time": 235.04,
+          "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_47.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 11
+        },
+        {
           "id": "q_c09_s06_3",
           "shortsCode": "Круг 9",
           "time": 291.44,
@@ -983,26 +1047,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 39,
-          "time": 42.4,
-          "end": 59.4,
-          "title": "Как газеты и слухи то глушат, то раздувают панику?"
-        },
-        {
-          "number": 48,
-          "time": 168.24,
-          "end": 178.0,
-          "title": "Как кончаются главы и почему это так действует?"
-        },
-        {
-          "number": 47,
-          "time": 235.04,
-          "end": 245.74,
-          "title": "Почему беда приходит в цветущем июне и куда пропадает время?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch07",
@@ -1124,22 +1169,31 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 43,
-          "time": 135.13,
-          "end": 147.85,
-          "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
         },
         {
-          "number": 44,
+          "id": "q_c43_ch07_1",
+          "shortsCode": "Круг 43",
+          "time": 135.13,
+          "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
+        },
+        {
+          "id": "q_c44_ch07_2",
+          "shortsCode": "Круг 44",
           "time": 205.55,
-          "end": 216.43,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 11
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch08",
@@ -1252,6 +1306,28 @@
       ],
       "questions": [
         {
+          "id": "q_c35_ch08_1",
+          "shortsCode": "Круг 35",
+          "time": 71.13,
+          "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 30
+        },
+        {
+          "id": "q_c43_ch08_2",
+          "shortsCode": "Круг 43",
+          "time": 71.13,
+          "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 30
+        },
+        {
           "id": "q_c13_s08_2",
           "shortsCode": "Круг 13",
           "time": 206.97,
@@ -1263,20 +1339,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 35,
-          "time": 71.13,
-          "end": 100.99,
-          "title": "Можно ли доверять рассказчику как свидетелю самого себя?"
-        },
-        {
-          "number": 43,
-          "time": 71.13,
-          "end": 100.99,
-          "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch09",
@@ -1400,6 +1463,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c36_ch09_2",
+          "shortsCode": "Круг 36",
+          "time": 93.36,
+          "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 9
+        },
+        {
           "id": "q_c20_s09_2",
           "shortsCode": "Круг 20",
           "time": 139.18,
@@ -1409,22 +1483,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 36,
-          "time": 93.36,
-          "end": 102.8,
-          "title": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?"
         },
         {
-          "number": 47,
+          "id": "q_c47_ch09_3",
+          "shortsCode": "Круг 47",
           "time": 264.6,
-          "end": 280.46,
-          "title": "Почему беда приходит в цветущем июне и куда пропадает время?"
+          "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_47.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch10",
@@ -1535,27 +1607,42 @@
           "title": "У шлюза"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 42,
+          "id": "q_c42_ch10_0",
+          "shortsCode": "Круг 42",
           "time": 180.69,
-          "end": 198.01,
-          "title": "Кто есть кто в толпе беженцев?"
+          "question": "Кто есть кто в толпе беженцев?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_42.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         },
         {
-          "number": 44,
+          "id": "q_c44_ch10_1",
+          "shortsCode": "Круг 44",
           "time": 180.69,
-          "end": 198.01,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         },
         {
-          "number": 38,
+          "id": "q_c38_ch10_2",
+          "shortsCode": "Круг 38",
           "time": 230.23,
-          "end": 238.59,
-          "title": "Чем викарий у обедни отличается от обезумевшего священника?"
+          "question": "Чем викарий у обедни отличается от обезумевшего священника?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 8
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch11",
@@ -1688,16 +1775,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c41_ch11_2",
+          "shortsCode": "Круг 41",
+          "time": 307.99,
+          "question": "Зачем конец света перенесён в дачные пригороды Лондона?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_41.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         }
       ],
-      "circles": [
-        {
-          "number": 41,
-          "time": 307.99,
-          "end": 325.21,
-          "title": "Зачем конец света перенесён в дачные пригороды Лондона?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch12",
@@ -1821,6 +1912,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c32_ch12_2",
+          "shortsCode": "Круг 32",
+          "time": 270.64,
+          "question": "Что такое сакральное?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_32.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 20
+        },
+        {
           "id": "q_c10_s12_2",
           "shortsCode": "Круг 10",
           "time": 291.02,
@@ -1830,22 +1932,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 32,
-          "time": 270.64,
-          "end": 290.26,
-          "title": "Что такое сакральное?"
         },
         {
-          "number": 38,
+          "id": "q_c38_ch12_3",
+          "shortsCode": "Круг 38",
           "time": 291.02,
-          "end": 318.74,
-          "title": "Чем викарий у обедни отличается от обезумевшего священника?"
+          "question": "Чем викарий у обедни отличается от обезумевшего священника?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 28
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch13",
@@ -1956,27 +2056,42 @@
           "title": "Парочки в парке"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 34,
+          "id": "q_c34_ch13_0",
+          "shortsCode": "Круг 34",
           "time": 10.4,
-          "end": 17.25,
-          "title": "Почему, пока философ парализован, его брат действует?"
+          "question": "Почему, пока философ парализован, его брат действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
         },
         {
-          "number": 39,
+          "id": "q_c39_ch13_1",
+          "shortsCode": "Круг 39",
           "time": 111.34,
-          "end": 123.94,
-          "title": "Как газеты и слухи то глушат, то раздувают панику?"
+          "question": "Как газеты и слухи то глушат, то раздувают панику?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         },
         {
-          "number": 41,
+          "id": "q_c41_ch13_2",
+          "shortsCode": "Круг 41",
           "time": 255.21,
-          "end": 266.82,
-          "title": "Зачем конец света перенесён в дачные пригороды Лондона?"
+          "question": "Зачем конец света перенесён в дачные пригороды Лондона?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_41.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch14",
@@ -2089,6 +2204,17 @@
       ],
       "questions": [
         {
+          "id": "q_c44_ch14_2",
+          "shortsCode": "Круг 44",
+          "time": 75.64,
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 18
+        },
+        {
           "id": "q_c11_s14_1",
           "shortsCode": "Круг 11",
           "time": 130.8,
@@ -2111,14 +2237,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 44,
-          "time": 75.64,
-          "end": 93.8,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch15",
@@ -2251,16 +2370,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c34_ch15_2",
+          "shortsCode": "Круг 34",
+          "time": 299.74,
+          "question": "Почему, пока философ парализован, его брат действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         }
       ],
-      "circles": [
-        {
-          "number": 34,
-          "time": 299.74,
-          "end": 316.32,
-          "title": "Почему, пока философ парализован, его брат действует?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch16",
@@ -2382,22 +2505,31 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 34,
-          "time": 212.2,
-          "end": 234.2,
-          "title": "Почему, пока философ парализован, его брат действует?"
         },
         {
-          "number": 43,
+          "id": "q_c34_ch16_1",
+          "shortsCode": "Круг 34",
+          "time": 212.2,
+          "question": "Почему, пока философ парализован, его брат действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 22
+        },
+        {
+          "id": "q_c43_ch16_2",
+          "shortsCode": "Круг 43",
           "time": 285.88,
-          "end": 299.58,
-          "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
+          "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch17",
@@ -2508,27 +2640,42 @@
           "title": "Холодная ночь у дороги"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 42,
+          "id": "q_c42_ch17_0",
+          "shortsCode": "Круг 42",
           "time": 188.9,
-          "end": 216.42,
-          "title": "Кто есть кто в толпе беженцев?"
+          "question": "Кто есть кто в толпе беженцев?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_42.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 28
         },
         {
-          "number": 44,
+          "id": "q_c44_ch17_1",
+          "shortsCode": "Круг 44",
           "time": 188.9,
-          "end": 216.42,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 28
         },
         {
-          "number": 34,
+          "id": "q_c34_ch17_2",
+          "shortsCode": "Круг 34",
           "time": 264.62,
-          "end": 277.42,
-          "title": "Почему, пока философ парализован, его брат действует?"
+          "question": "Почему, пока философ парализован, его брат действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch18",
@@ -2650,28 +2797,42 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c44_ch18_1",
+          "shortsCode": "Круг 44",
+          "time": 165.02,
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 9
+        },
+        {
+          "id": "q_c34_ch18_2",
+          "shortsCode": "Круг 34",
+          "time": 256.08,
+          "question": "Почему, пока философ парализован, его брат действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_34.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
+        },
+        {
+          "id": "q_c48_ch18_3",
+          "shortsCode": "Круг 48",
+          "time": 313.28,
+          "question": "Как кончаются главы и почему это так действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_48.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
         }
       ],
-      "circles": [
-        {
-          "number": 44,
-          "time": 165.02,
-          "end": 174.32,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
-        },
-        {
-          "number": 34,
-          "time": 256.08,
-          "end": 270.74,
-          "title": "Почему, пока философ парализован, его брат действует?"
-        },
-        {
-          "number": 48,
-          "time": 313.28,
-          "end": 323.78,
-          "title": "Как кончаются главы и почему это так действует?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch19",
@@ -2782,21 +2943,31 @@
           "title": "Пятый цилиндр"
         }
       ],
-      "questions": [],
-      "circles": [
+      "questions": [
         {
-          "number": 35,
+          "id": "q_c35_ch19_0",
+          "shortsCode": "Круг 35",
           "time": 102.47,
-          "end": 115.45,
-          "title": "Можно ли доверять рассказчику как свидетелю самого себя?"
+          "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         },
         {
-          "number": 45,
+          "id": "q_c45_ch19_1",
+          "shortsCode": "Круг 45",
           "time": 198.27,
-          "end": 215.19,
-          "title": "Что говорит отношение героев к животным?"
+          "question": "Что говорит отношение героев к животным?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch20",
@@ -2909,6 +3080,28 @@
       ],
       "questions": [
         {
+          "id": "q_c45_ch20_2",
+          "shortsCode": "Круг 45",
+          "time": 135.1,
+          "question": "Что говорит отношение героев к животным?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 7
+        },
+        {
+          "id": "q_c36_ch20_3",
+          "shortsCode": "Круг 36",
+          "time": 195.3,
+          "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_36.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 11
+        },
+        {
           "id": "q_c12_s20_2",
           "shortsCode": "Круг 12",
           "time": 230.92,
@@ -2931,20 +3124,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 45,
-          "time": 135.1,
-          "end": 142.46,
-          "title": "Что говорит отношение героев к животным?"
-        },
-        {
-          "number": 36,
-          "time": 195.3,
-          "end": 206.6,
-          "title": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch21",
@@ -3079,6 +3259,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c37_ch21_5",
+          "shortsCode": "Круг 37",
+          "time": 110.38,
+          "question": "Зачем в книге о войне красная трава?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
+        },
+        {
           "id": "q_c12_s21_3",
           "shortsCode": "Круг 12",
           "time": 168.06,
@@ -3112,14 +3303,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 37,
-          "time": 110.38,
-          "end": 120.66,
-          "title": "Зачем в книге о войне красная трава?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch22",
@@ -3243,6 +3427,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c35_ch22_3",
+          "shortsCode": "Круг 35",
+          "time": 85.98,
+          "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_35.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
+        },
+        {
           "id": "q_c12_s22_2",
           "shortsCode": "Круг 12",
           "time": 148.24,
@@ -3265,14 +3460,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 35,
-          "time": 85.98,
-          "end": 102.64,
-          "title": "Можно ли доверять рассказчику как свидетелю самого себя?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch23",
@@ -3385,6 +3573,28 @@
       ],
       "questions": [
         {
+          "id": "q_c47_ch23_1",
+          "shortsCode": "Круг 47",
+          "time": 58.24,
+          "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_47.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 11
+        },
+        {
+          "id": "q_c38_ch23_2",
+          "shortsCode": "Круг 38",
+          "time": 132.34,
+          "question": "Чем викарий у обедни отличается от обезумевшего священника?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
+        },
+        {
           "id": "q_c18_s23_2",
           "shortsCode": "Круг 18",
           "time": 229.42,
@@ -3396,20 +3606,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 47,
-          "time": 58.24,
-          "end": 68.88,
-          "title": "Почему беда приходит в цветущем июне и куда пропадает время?"
-        },
-        {
-          "number": 38,
-          "time": 132.34,
-          "end": 149.06,
-          "title": "Чем викарий у обедни отличается от обезумевшего священника?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch24",
@@ -3522,6 +3719,17 @@
       ],
       "questions": [
         {
+          "id": "q_c45_ch24_1",
+          "shortsCode": "Круг 45",
+          "time": 88.0,
+          "question": "Что говорит отношение героев к животным?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
+        },
+        {
           "id": "q_c19_s24_1",
           "shortsCode": "Круг 19",
           "time": 184.82,
@@ -3531,28 +3739,31 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c37_ch24_2",
+          "shortsCode": "Круг 37",
+          "time": 256.2,
+          "question": "Зачем в книге о войне красная трава?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_37.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c49_ch24_3",
+          "shortsCode": "Круг 49",
+          "time": 308.02,
+          "question": "Какой символ главный: треножник или микроскоп и бактерия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_49.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
         }
       ],
-      "circles": [
-        {
-          "number": 45,
-          "time": 88.0,
-          "end": 102.7,
-          "title": "Что говорит отношение героев к животным?"
-        },
-        {
-          "number": 37,
-          "time": 256.2,
-          "end": 268.04,
-          "title": "Зачем в книге о войне красная трава?"
-        },
-        {
-          "number": 49,
-          "time": 308.02,
-          "end": 324.7,
-          "title": "Какой символ главный: треножник или микроскоп и бактерия?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch25",
@@ -3685,22 +3896,31 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
-        }
-      ],
-      "circles": [
-        {
-          "number": 45,
-          "time": 164.11,
-          "end": 184.77,
-          "title": "Что говорит отношение героев к животным?"
         },
         {
-          "number": 46,
+          "id": "q_c45_ch25_2",
+          "shortsCode": "Круг 45",
+          "time": 164.11,
+          "question": "Что говорит отношение героев к животным?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_45.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 21
+        },
+        {
+          "id": "q_c46_ch25_3",
+          "shortsCode": "Круг 46",
           "time": 205.13,
-          "end": 219.41,
-          "title": "Почему у главных героев нет имён, а у случайных людей есть?"
+          "question": "Почему у главных героев нет имён, а у случайных людей есть?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_46.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 14
         }
-      ]
+      ],
+      "circles": []
     },
     {
       "id": "ch26",
@@ -3979,16 +4199,20 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c44_ch27_2",
+          "shortsCode": "Круг 44",
+          "time": 246.98,
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 44,
-          "time": 246.98,
-          "end": 258.52,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch28",
@@ -4247,6 +4471,17 @@
       ],
       "questions": [
         {
+          "id": "q_c44_ch29_2",
+          "shortsCode": "Круг 44",
+          "time": 61.22,
+          "question": "Кто спасается за деньги: как устроена экономика паники?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_44.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 17
+        },
+        {
           "id": "q_c15_s29_1",
           "shortsCode": "Круг 15",
           "time": 170.64,
@@ -4256,6 +4491,17 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c38_ch29_3",
+          "shortsCode": "Круг 38",
+          "time": 230.38,
+          "question": "Чем викарий у обедни отличается от обезумевшего священника?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 15
         },
         {
           "id": "q_c26_ch29_1",
@@ -4269,20 +4515,7 @@
           "durationSec": 21
         }
       ],
-      "circles": [
-        {
-          "number": 44,
-          "time": 61.22,
-          "end": 78.08,
-          "title": "Кто спасается за деньги: как устроена экономика паники?"
-        },
-        {
-          "number": 38,
-          "time": 230.38,
-          "end": 244.92,
-          "title": "Чем викарий у обедни отличается от обезумевшего священника?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch30",
@@ -4404,28 +4637,42 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 12
+        },
+        {
+          "id": "q_c49_ch30_1",
+          "shortsCode": "Круг 49",
+          "time": 161.26,
+          "question": "Какой символ главный: треножник или микроскоп и бактерия?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_49.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 18
+        },
+        {
+          "id": "q_c38_ch30_2",
+          "shortsCode": "Круг 38",
+          "time": 198.86,
+          "question": "Чем викарий у обедни отличается от обезумевшего священника?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_38.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 19
+        },
+        {
+          "id": "q_c48_ch30_3",
+          "shortsCode": "Круг 48",
+          "time": 317.74,
+          "question": "Как кончаются главы и почему это так действует?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_48.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 13
         }
       ],
-      "circles": [
-        {
-          "number": 49,
-          "time": 161.26,
-          "end": 178.86,
-          "title": "Какой символ главный: треножник или микроскоп и бактерия?"
-        },
-        {
-          "number": 38,
-          "time": 198.86,
-          "end": 217.94,
-          "title": "Чем викарий у обедни отличается от обезумевшего священника?"
-        },
-        {
-          "number": 48,
-          "time": 317.74,
-          "end": 330.86,
-          "title": "Как кончаются главы и почему это так действует?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch31",
@@ -4538,6 +4785,39 @@
       ],
       "questions": [
         {
+          "id": "q_c47_ch31_1",
+          "shortsCode": "Круг 47",
+          "time": 128.47,
+          "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_47.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
+        },
+        {
+          "id": "q_c39_ch31_2",
+          "shortsCode": "Круг 39",
+          "time": 186.25,
+          "question": "Как газеты и слухи то глушат, то раздувают панику?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_39.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
+        },
+        {
+          "id": "q_c40_ch31_3",
+          "shortsCode": "Круг 40",
+          "time": 186.25,
+          "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
+        },
+        {
           "id": "q_c27_ch31_0",
           "shortsCode": "Круг 27",
           "time": 289.65,
@@ -4549,26 +4829,7 @@
           "durationSec": 12
         }
       ],
-      "circles": [
-        {
-          "number": 47,
-          "time": 128.47,
-          "end": 138.51,
-          "title": "Почему беда приходит в цветущем июне и куда пропадает время?"
-        },
-        {
-          "number": 39,
-          "time": 186.25,
-          "end": 202.57,
-          "title": "Как газеты и слухи то глушат, то раздувают панику?"
-        },
-        {
-          "number": 40,
-          "time": 186.25,
-          "end": 202.57,
-          "title": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?"
-        }
-      ]
+      "circles": []
     },
     {
       "id": "ch32",
@@ -4692,6 +4953,17 @@
           "durationSec": 12
         },
         {
+          "id": "q_c40_ch32_5",
+          "shortsCode": "Круг 40",
+          "time": 59.82,
+          "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 10
+        },
+        {
           "id": "q_c28_ch32_1",
           "shortsCode": "Круг 28",
           "time": 118.12,
@@ -4734,40 +5006,53 @@
           "youtubeId": null,
           "youtubeUrl": null,
           "durationSec": 14
+        },
+        {
+          "id": "q_c40_ch32_6",
+          "shortsCode": "Круг 40",
+          "time": 278.28,
+          "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_40.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 16
+        },
+        {
+          "id": "q_c43_ch32_7",
+          "shortsCode": "Круг 43",
+          "time": 308.26,
+          "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_43.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c32_ch32_8",
+          "shortsCode": "Круг 32",
+          "time": 319.88,
+          "question": "Что такое сакральное?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_32.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 37
+        },
+        {
+          "id": "q_c33_ch32_9",
+          "shortsCode": "Круг 33",
+          "time": 319.88,
+          "question": "Почему истина — это «кто», а не «что»?",
+          "anchor": "",
+          "shortSrc": "media/shorts/circle_33.mp4",
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 37
         }
       ],
-      "circles": [
-        {
-          "number": 40,
-          "time": 59.82,
-          "end": 69.38,
-          "title": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?"
-        },
-        {
-          "number": 40,
-          "time": 278.28,
-          "end": 294.6,
-          "title": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?"
-        },
-        {
-          "number": 43,
-          "time": 308.26,
-          "end": 319.88,
-          "title": "Почему жена почти не появляется, а ей отдана последняя строка?"
-        },
-        {
-          "number": 32,
-          "time": 319.88,
-          "end": 357.08,
-          "title": "Что такое сакральное?"
-        },
-        {
-          "number": 33,
-          "time": 319.88,
-          "end": 357.08,
-          "title": "Почему истина — это «кто», а не «что»?"
-        }
-      ]
+      "circles": []
     }
   ],
   "totalCirclesCount": 49

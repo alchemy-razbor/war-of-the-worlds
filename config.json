@@ -256,10 +256,75 @@
           "time": 28.22,
           "question": "Какой символ главный: треножник или микроскоп и бактерия?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_49.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 6
+          "durationSec": 6,
+          "shortDeck": {
+            "audio": "media/short_decks/c49/audio.m4a",
+            "duration": 124.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c49/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c49/s01.webp",
+                "depth": "media/short_decks/c49/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c49/s02.webp",
+                "depth": "media/short_decks/c49/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c49/s03.webp",
+                "depth": "media/short_decks/c49/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c49/s04.webp",
+                "depth": "media/short_decks/c49/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.1,
+                "src": "media/short_decks/c49/s05.webp",
+                "depth": "media/short_decks/c49/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.87,
+                "src": "media/short_decks/c49/s06.webp",
+                "depth": "media/short_decks/c49/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.65,
+                "src": "media/short_decks/c49/s07.webp",
+                "depth": "media/short_decks/c49/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.42,
+                "src": "media/short_decks/c49/s08.webp",
+                "depth": "media/short_decks/c49/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.2,
+                "src": "media/short_decks/c49/s09.webp",
+                "depth": "media/short_decks/c49/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c03_s01_1",
@@ -289,10 +354,75 @@
           "time": 218.56,
           "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_36.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 11
+          "durationSec": 11,
+          "shortDeck": {
+            "audio": "media/short_decks/c36/audio.m4a",
+            "duration": 115.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c36/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c36/s01.webp",
+                "depth": "media/short_decks/c36/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.7,
+                "src": "media/short_decks/c36/s02.webp",
+                "depth": "media/short_decks/c36/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.41,
+                "src": "media/short_decks/c36/s03.webp",
+                "depth": "media/short_decks/c36/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.11,
+                "src": "media/short_decks/c36/s04.webp",
+                "depth": "media/short_decks/c36/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.81,
+                "src": "media/short_decks/c36/s05.webp",
+                "depth": "media/short_decks/c36/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.52,
+                "src": "media/short_decks/c36/s06.webp",
+                "depth": "media/short_decks/c36/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.22,
+                "src": "media/short_decks/c36/s07.webp",
+                "depth": "media/short_decks/c36/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.92,
+                "src": "media/short_decks/c36/s08.webp",
+                "depth": "media/short_decks/c36/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.63,
+                "src": "media/short_decks/c36/s09.webp",
+                "depth": "media/short_decks/c36/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -424,10 +554,75 @@
           "time": 270.81,
           "question": "Какой символ главный: треножник или микроскоп и бактерия?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_49.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 14
+          "durationSec": 14,
+          "shortDeck": {
+            "audio": "media/short_decks/c49/audio.m4a",
+            "duration": 124.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c49/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c49/s01.webp",
+                "depth": "media/short_decks/c49/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c49/s02.webp",
+                "depth": "media/short_decks/c49/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c49/s03.webp",
+                "depth": "media/short_decks/c49/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c49/s04.webp",
+                "depth": "media/short_decks/c49/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.1,
+                "src": "media/short_decks/c49/s05.webp",
+                "depth": "media/short_decks/c49/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.87,
+                "src": "media/short_decks/c49/s06.webp",
+                "depth": "media/short_decks/c49/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.65,
+                "src": "media/short_decks/c49/s07.webp",
+                "depth": "media/short_decks/c49/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.42,
+                "src": "media/short_decks/c49/s08.webp",
+                "depth": "media/short_decks/c49/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.2,
+                "src": "media/short_decks/c49/s09.webp",
+                "depth": "media/short_decks/c49/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c46_ch02_2",
@@ -435,10 +630,63 @@
           "time": 296.25,
           "question": "Почему у главных героев нет имён, а у случайных людей есть?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_46.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c46/audio.m4a",
+            "duration": 111.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c46/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c46/s01.webp",
+                "depth": "media/short_decks/c46/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.5,
+                "src": "media/short_decks/c46/s02.webp",
+                "depth": "media/short_decks/c46/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.01,
+                "src": "media/short_decks/c46/s03.webp",
+                "depth": "media/short_decks/c46/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.51,
+                "src": "media/short_decks/c46/s04.webp",
+                "depth": "media/short_decks/c46/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.02,
+                "src": "media/short_decks/c46/s05.webp",
+                "depth": "media/short_decks/c46/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.52,
+                "src": "media/short_decks/c46/s06.webp",
+                "depth": "media/short_decks/c46/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.03,
+                "src": "media/short_decks/c46/s07.webp",
+                "depth": "media/short_decks/c46/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -581,10 +829,63 @@
           "time": 282.56,
           "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 14
+          "durationSec": 14,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 110.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.33,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.65,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.98,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.31,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.64,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.96,
+                "src": "media/short_decks/c35/s07.webp",
+                "depth": "media/short_decks/c35/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -862,10 +1163,81 @@
           "time": 208.37,
           "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 123.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.31,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.93,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.24,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.55,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.85,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.16,
+                "src": "media/short_decks/c43/s08.webp",
+                "depth": "media/short_decks/c43/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.47,
+                "src": "media/short_decks/c43/s09.webp",
+                "depth": "media/short_decks/c43/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.78,
+                "src": "media/short_decks/c43/s10.webp",
+                "depth": "media/short_decks/c43/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c04_s05_2",
@@ -884,10 +1256,75 @@
           "time": 304.26,
           "question": "Какой символ главный: треножник или микроскоп и бактерия?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_49.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c49/audio.m4a",
+            "duration": 124.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c49/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c49/s01.webp",
+                "depth": "media/short_decks/c49/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c49/s02.webp",
+                "depth": "media/short_decks/c49/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c49/s03.webp",
+                "depth": "media/short_decks/c49/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c49/s04.webp",
+                "depth": "media/short_decks/c49/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.1,
+                "src": "media/short_decks/c49/s05.webp",
+                "depth": "media/short_decks/c49/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.87,
+                "src": "media/short_decks/c49/s06.webp",
+                "depth": "media/short_decks/c49/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.65,
+                "src": "media/short_decks/c49/s07.webp",
+                "depth": "media/short_decks/c49/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.42,
+                "src": "media/short_decks/c49/s08.webp",
+                "depth": "media/short_decks/c49/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.2,
+                "src": "media/short_decks/c49/s09.webp",
+                "depth": "media/short_decks/c49/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1008,10 +1445,69 @@
           "time": 42.4,
           "question": "Как газеты и слухи то глушат, то раздувают панику?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_39.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c39/audio.m4a",
+            "duration": 131.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c39/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c39/s01.webp",
+                "depth": "media/short_decks/c39/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.16,
+                "src": "media/short_decks/c39/s02.webp",
+                "depth": "media/short_decks/c39/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.32,
+                "src": "media/short_decks/c39/s03.webp",
+                "depth": "media/short_decks/c39/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.48,
+                "src": "media/short_decks/c39/s04.webp",
+                "depth": "media/short_decks/c39/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.64,
+                "src": "media/short_decks/c39/s05.webp",
+                "depth": "media/short_decks/c39/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.81,
+                "src": "media/short_decks/c39/s06.webp",
+                "depth": "media/short_decks/c39/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.97,
+                "src": "media/short_decks/c39/s07.webp",
+                "depth": "media/short_decks/c39/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.13,
+                "src": "media/short_decks/c39/s08.webp",
+                "depth": "media/short_decks/c39/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c48_ch06_2",
@@ -1019,10 +1515,57 @@
           "time": 168.24,
           "question": "Как кончаются главы и почему это так действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_48.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c48/audio.m4a",
+            "duration": 119.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c48/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c48/s01.webp",
+                "depth": "media/short_decks/c48/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.28,
+                "src": "media/short_decks/c48/s02.webp",
+                "depth": "media/short_decks/c48/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.55,
+                "src": "media/short_decks/c48/s03.webp",
+                "depth": "media/short_decks/c48/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.83,
+                "src": "media/short_decks/c48/s04.webp",
+                "depth": "media/short_decks/c48/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.1,
+                "src": "media/short_decks/c48/s05.webp",
+                "depth": "media/short_decks/c48/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.38,
+                "src": "media/short_decks/c48/s06.webp",
+                "depth": "media/short_decks/c48/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c47_ch06_3",
@@ -1030,10 +1573,63 @@
           "time": 235.04,
           "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_47.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 11
+          "durationSec": 11,
+          "shortDeck": {
+            "audio": "media/short_decks/c47/audio.m4a",
+            "duration": 104.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c47/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c47/s01.webp",
+                "depth": "media/short_decks/c47/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.51,
+                "src": "media/short_decks/c47/s02.webp",
+                "depth": "media/short_decks/c47/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.02,
+                "src": "media/short_decks/c47/s03.webp",
+                "depth": "media/short_decks/c47/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.53,
+                "src": "media/short_decks/c47/s04.webp",
+                "depth": "media/short_decks/c47/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.03,
+                "src": "media/short_decks/c47/s05.webp",
+                "depth": "media/short_decks/c47/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.54,
+                "src": "media/short_decks/c47/s06.webp",
+                "depth": "media/short_decks/c47/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.05,
+                "src": "media/short_decks/c47/s07.webp",
+                "depth": "media/short_decks/c47/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c09_s06_3",
@@ -1176,10 +1772,81 @@
           "time": 135.13,
           "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 13
+          "durationSec": 13,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 123.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.31,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.93,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.24,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.55,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.85,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.16,
+                "src": "media/short_decks/c43/s08.webp",
+                "depth": "media/short_decks/c43/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.47,
+                "src": "media/short_decks/c43/s09.webp",
+                "depth": "media/short_decks/c43/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.78,
+                "src": "media/short_decks/c43/s10.webp",
+                "depth": "media/short_decks/c43/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch07_2",
@@ -1187,10 +1854,69 @@
           "time": 205.55,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 11
+          "durationSec": 11,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1311,10 +2037,63 @@
           "time": 71.13,
           "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 30
+          "durationSec": 30,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 110.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.33,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.65,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.98,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.31,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.64,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.96,
+                "src": "media/short_decks/c35/s07.webp",
+                "depth": "media/short_decks/c35/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch08_2",
@@ -1322,10 +2101,81 @@
           "time": 71.13,
           "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 30
+          "durationSec": 30,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 123.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.31,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.93,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.24,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.55,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.85,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.16,
+                "src": "media/short_decks/c43/s08.webp",
+                "depth": "media/short_decks/c43/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.47,
+                "src": "media/short_decks/c43/s09.webp",
+                "depth": "media/short_decks/c43/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.78,
+                "src": "media/short_decks/c43/s10.webp",
+                "depth": "media/short_decks/c43/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c13_s08_2",
@@ -1468,10 +2318,75 @@
           "time": 93.36,
           "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_36.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 9
+          "durationSec": 9,
+          "shortDeck": {
+            "audio": "media/short_decks/c36/audio.m4a",
+            "duration": 115.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c36/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c36/s01.webp",
+                "depth": "media/short_decks/c36/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.7,
+                "src": "media/short_decks/c36/s02.webp",
+                "depth": "media/short_decks/c36/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.41,
+                "src": "media/short_decks/c36/s03.webp",
+                "depth": "media/short_decks/c36/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.11,
+                "src": "media/short_decks/c36/s04.webp",
+                "depth": "media/short_decks/c36/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.81,
+                "src": "media/short_decks/c36/s05.webp",
+                "depth": "media/short_decks/c36/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.52,
+                "src": "media/short_decks/c36/s06.webp",
+                "depth": "media/short_decks/c36/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.22,
+                "src": "media/short_decks/c36/s07.webp",
+                "depth": "media/short_decks/c36/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.92,
+                "src": "media/short_decks/c36/s08.webp",
+                "depth": "media/short_decks/c36/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.63,
+                "src": "media/short_decks/c36/s09.webp",
+                "depth": "media/short_decks/c36/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c20_s09_2",
@@ -1490,10 +2405,63 @@
           "time": 264.6,
           "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_47.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 16
+          "durationSec": 16,
+          "shortDeck": {
+            "audio": "media/short_decks/c47/audio.m4a",
+            "duration": 104.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c47/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c47/s01.webp",
+                "depth": "media/short_decks/c47/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.51,
+                "src": "media/short_decks/c47/s02.webp",
+                "depth": "media/short_decks/c47/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.02,
+                "src": "media/short_decks/c47/s03.webp",
+                "depth": "media/short_decks/c47/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.53,
+                "src": "media/short_decks/c47/s04.webp",
+                "depth": "media/short_decks/c47/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.03,
+                "src": "media/short_decks/c47/s05.webp",
+                "depth": "media/short_decks/c47/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.54,
+                "src": "media/short_decks/c47/s06.webp",
+                "depth": "media/short_decks/c47/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.05,
+                "src": "media/short_decks/c47/s07.webp",
+                "depth": "media/short_decks/c47/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1614,10 +2582,69 @@
           "time": 180.69,
           "question": "Кто есть кто в толпе беженцев?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_42.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c42/audio.m4a",
+            "duration": 86.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c42/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.62,
+                "src": "media/short_decks/c42/s01.webp",
+                "depth": "media/short_decks/c42/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 18.32,
+                "src": "media/short_decks/c42/s02.webp",
+                "depth": "media/short_decks/c42/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.02,
+                "src": "media/short_decks/c42/s03.webp",
+                "depth": "media/short_decks/c42/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.72,
+                "src": "media/short_decks/c42/s04.webp",
+                "depth": "media/short_decks/c42/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.42,
+                "src": "media/short_decks/c42/s05.webp",
+                "depth": "media/short_decks/c42/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.12,
+                "src": "media/short_decks/c42/s06.webp",
+                "depth": "media/short_decks/c42/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.82,
+                "src": "media/short_decks/c42/s07.webp",
+                "depth": "media/short_decks/c42/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.52,
+                "src": "media/short_decks/c42/s08.webp",
+                "depth": "media/short_decks/c42/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch10_1",
@@ -1625,10 +2652,69 @@
           "time": 180.69,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch10_2",
@@ -1636,10 +2722,63 @@
           "time": 230.23,
           "question": "Чем викарий у обедни отличается от обезумевшего священника?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 8
+          "durationSec": 8,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 127.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.85,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.69,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.54,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.38,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.23,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.07,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1782,10 +2921,69 @@
           "time": 307.99,
           "question": "Зачем конец света перенесён в дачные пригороды Лондона?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_41.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c41/audio.m4a",
+            "duration": 116.17,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c41/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c41/s01.webp",
+                "depth": "media/short_decks/c41/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.27,
+                "src": "media/short_decks/c41/s02.webp",
+                "depth": "media/short_decks/c41/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.54,
+                "src": "media/short_decks/c41/s03.webp",
+                "depth": "media/short_decks/c41/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.81,
+                "src": "media/short_decks/c41/s04.webp",
+                "depth": "media/short_decks/c41/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.09,
+                "src": "media/short_decks/c41/s05.webp",
+                "depth": "media/short_decks/c41/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.36,
+                "src": "media/short_decks/c41/s06.webp",
+                "depth": "media/short_decks/c41/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.63,
+                "src": "media/short_decks/c41/s07.webp",
+                "depth": "media/short_decks/c41/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.9,
+                "src": "media/short_decks/c41/s08.webp",
+                "depth": "media/short_decks/c41/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1917,10 +3115,75 @@
           "time": 270.64,
           "question": "Что такое сакральное?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_32.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 20
+          "durationSec": 20,
+          "shortDeck": {
+            "audio": "media/short_decks/c32/audio.m4a",
+            "duration": 115.12,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c32/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c32/s01.webp",
+                "depth": "media/short_decks/c32/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.68,
+                "src": "media/short_decks/c32/s02.webp",
+                "depth": "media/short_decks/c32/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.36,
+                "src": "media/short_decks/c32/s03.webp",
+                "depth": "media/short_decks/c32/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.04,
+                "src": "media/short_decks/c32/s04.webp",
+                "depth": "media/short_decks/c32/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.72,
+                "src": "media/short_decks/c32/s05.webp",
+                "depth": "media/short_decks/c32/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.4,
+                "src": "media/short_decks/c32/s06.webp",
+                "depth": "media/short_decks/c32/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.08,
+                "src": "media/short_decks/c32/s07.webp",
+                "depth": "media/short_decks/c32/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.76,
+                "src": "media/short_decks/c32/s08.webp",
+                "depth": "media/short_decks/c32/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.44,
+                "src": "media/short_decks/c32/s09.webp",
+                "depth": "media/short_decks/c32/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c10_s12_2",
@@ -1939,10 +3202,63 @@
           "time": 291.02,
           "question": "Чем викарий у обедни отличается от обезумевшего священника?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 28
+          "durationSec": 28,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 127.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.85,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.69,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.54,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.38,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.23,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.07,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2063,10 +3379,69 @@
           "time": 10.4,
           "question": "Почему, пока философ парализован, его брат действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 7
+          "durationSec": 7,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 113.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.94,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.81,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.75,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.69,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.62,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.56,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c39_ch13_1",
@@ -2074,10 +3449,69 @@
           "time": 111.34,
           "question": "Как газеты и слухи то глушат, то раздувают панику?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_39.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 13
+          "durationSec": 13,
+          "shortDeck": {
+            "audio": "media/short_decks/c39/audio.m4a",
+            "duration": 131.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c39/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c39/s01.webp",
+                "depth": "media/short_decks/c39/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.16,
+                "src": "media/short_decks/c39/s02.webp",
+                "depth": "media/short_decks/c39/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.32,
+                "src": "media/short_decks/c39/s03.webp",
+                "depth": "media/short_decks/c39/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.48,
+                "src": "media/short_decks/c39/s04.webp",
+                "depth": "media/short_decks/c39/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.64,
+                "src": "media/short_decks/c39/s05.webp",
+                "depth": "media/short_decks/c39/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.81,
+                "src": "media/short_decks/c39/s06.webp",
+                "depth": "media/short_decks/c39/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.97,
+                "src": "media/short_decks/c39/s07.webp",
+                "depth": "media/short_decks/c39/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.13,
+                "src": "media/short_decks/c39/s08.webp",
+                "depth": "media/short_decks/c39/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c41_ch13_2",
@@ -2085,10 +3519,69 @@
           "time": 255.21,
           "question": "Зачем конец света перенесён в дачные пригороды Лондона?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_41.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c41/audio.m4a",
+            "duration": 116.17,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c41/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c41/s01.webp",
+                "depth": "media/short_decks/c41/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.27,
+                "src": "media/short_decks/c41/s02.webp",
+                "depth": "media/short_decks/c41/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.54,
+                "src": "media/short_decks/c41/s03.webp",
+                "depth": "media/short_decks/c41/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.81,
+                "src": "media/short_decks/c41/s04.webp",
+                "depth": "media/short_decks/c41/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.09,
+                "src": "media/short_decks/c41/s05.webp",
+                "depth": "media/short_decks/c41/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.36,
+                "src": "media/short_decks/c41/s06.webp",
+                "depth": "media/short_decks/c41/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.63,
+                "src": "media/short_decks/c41/s07.webp",
+                "depth": "media/short_decks/c41/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.9,
+                "src": "media/short_decks/c41/s08.webp",
+                "depth": "media/short_decks/c41/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2209,10 +3702,69 @@
           "time": 75.64,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 18
+          "durationSec": 18,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c11_s14_1",
@@ -2377,10 +3929,69 @@
           "time": 299.74,
           "question": "Почему, пока философ парализован, его брат действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 113.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.94,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.81,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.75,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.69,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.62,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.56,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2512,10 +4123,69 @@
           "time": 212.2,
           "question": "Почему, пока философ парализован, его брат действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 22
+          "durationSec": 22,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 113.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.94,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.81,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.75,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.69,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.62,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.56,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch16_2",
@@ -2523,10 +4193,81 @@
           "time": 285.88,
           "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 14
+          "durationSec": 14,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 123.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.31,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.93,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.24,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.55,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.85,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.16,
+                "src": "media/short_decks/c43/s08.webp",
+                "depth": "media/short_decks/c43/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.47,
+                "src": "media/short_decks/c43/s09.webp",
+                "depth": "media/short_decks/c43/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.78,
+                "src": "media/short_decks/c43/s10.webp",
+                "depth": "media/short_decks/c43/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2647,10 +4388,69 @@
           "time": 188.9,
           "question": "Кто есть кто в толпе беженцев?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_42.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 28
+          "durationSec": 28,
+          "shortDeck": {
+            "audio": "media/short_decks/c42/audio.m4a",
+            "duration": 86.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c42/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.62,
+                "src": "media/short_decks/c42/s01.webp",
+                "depth": "media/short_decks/c42/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 18.32,
+                "src": "media/short_decks/c42/s02.webp",
+                "depth": "media/short_decks/c42/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.02,
+                "src": "media/short_decks/c42/s03.webp",
+                "depth": "media/short_decks/c42/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.72,
+                "src": "media/short_decks/c42/s04.webp",
+                "depth": "media/short_decks/c42/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.42,
+                "src": "media/short_decks/c42/s05.webp",
+                "depth": "media/short_decks/c42/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.12,
+                "src": "media/short_decks/c42/s06.webp",
+                "depth": "media/short_decks/c42/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.82,
+                "src": "media/short_decks/c42/s07.webp",
+                "depth": "media/short_decks/c42/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.52,
+                "src": "media/short_decks/c42/s08.webp",
+                "depth": "media/short_decks/c42/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch17_1",
@@ -2658,10 +4458,69 @@
           "time": 188.9,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 28
+          "durationSec": 28,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch17_2",
@@ -2669,10 +4528,69 @@
           "time": 264.62,
           "question": "Почему, пока философ парализован, его брат действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 13
+          "durationSec": 13,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 113.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.94,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.81,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.75,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.69,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.62,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.56,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2804,10 +4722,69 @@
           "time": 165.02,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 9
+          "durationSec": 9,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch18_2",
@@ -2815,10 +4792,69 @@
           "time": 256.08,
           "question": "Почему, пока философ парализован, его брат действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_34.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 15
+          "durationSec": 15,
+          "shortDeck": {
+            "audio": "media/short_decks/c34/audio.m4a",
+            "duration": 113.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c34/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c34/s01.webp",
+                "depth": "media/short_decks/c34/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.94,
+                "src": "media/short_decks/c34/s02.webp",
+                "depth": "media/short_decks/c34/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c34/s03.webp",
+                "depth": "media/short_decks/c34/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.81,
+                "src": "media/short_decks/c34/s04.webp",
+                "depth": "media/short_decks/c34/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.75,
+                "src": "media/short_decks/c34/s05.webp",
+                "depth": "media/short_decks/c34/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.69,
+                "src": "media/short_decks/c34/s06.webp",
+                "depth": "media/short_decks/c34/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.62,
+                "src": "media/short_decks/c34/s07.webp",
+                "depth": "media/short_decks/c34/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.56,
+                "src": "media/short_decks/c34/s08.webp",
+                "depth": "media/short_decks/c34/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c48_ch18_3",
@@ -2826,10 +4862,57 @@
           "time": 313.28,
           "question": "Как кончаются главы и почему это так действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_48.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c48/audio.m4a",
+            "duration": 119.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c48/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c48/s01.webp",
+                "depth": "media/short_decks/c48/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.28,
+                "src": "media/short_decks/c48/s02.webp",
+                "depth": "media/short_decks/c48/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.55,
+                "src": "media/short_decks/c48/s03.webp",
+                "depth": "media/short_decks/c48/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.83,
+                "src": "media/short_decks/c48/s04.webp",
+                "depth": "media/short_decks/c48/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.1,
+                "src": "media/short_decks/c48/s05.webp",
+                "depth": "media/short_decks/c48/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.38,
+                "src": "media/short_decks/c48/s06.webp",
+                "depth": "media/short_decks/c48/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2950,10 +5033,63 @@
           "time": 102.47,
           "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 13
+          "durationSec": 13,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 110.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.33,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.65,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.98,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.31,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.64,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.96,
+                "src": "media/short_decks/c35/s07.webp",
+                "depth": "media/short_decks/c35/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c45_ch19_1",
@@ -2961,10 +5097,63 @@
           "time": 198.27,
           "question": "Что говорит отношение героев к животным?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_45.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c45/audio.m4a",
+            "duration": 106.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c45/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c45/s01.webp",
+                "depth": "media/short_decks/c45/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.77,
+                "src": "media/short_decks/c45/s02.webp",
+                "depth": "media/short_decks/c45/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.53,
+                "src": "media/short_decks/c45/s03.webp",
+                "depth": "media/short_decks/c45/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.3,
+                "src": "media/short_decks/c45/s04.webp",
+                "depth": "media/short_decks/c45/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.07,
+                "src": "media/short_decks/c45/s05.webp",
+                "depth": "media/short_decks/c45/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.84,
+                "src": "media/short_decks/c45/s06.webp",
+                "depth": "media/short_decks/c45/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.6,
+                "src": "media/short_decks/c45/s07.webp",
+                "depth": "media/short_decks/c45/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3085,10 +5274,63 @@
           "time": 135.1,
           "question": "Что говорит отношение героев к животным?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_45.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 7
+          "durationSec": 7,
+          "shortDeck": {
+            "audio": "media/short_decks/c45/audio.m4a",
+            "duration": 106.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c45/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c45/s01.webp",
+                "depth": "media/short_decks/c45/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.77,
+                "src": "media/short_decks/c45/s02.webp",
+                "depth": "media/short_decks/c45/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.53,
+                "src": "media/short_decks/c45/s03.webp",
+                "depth": "media/short_decks/c45/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.3,
+                "src": "media/short_decks/c45/s04.webp",
+                "depth": "media/short_decks/c45/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.07,
+                "src": "media/short_decks/c45/s05.webp",
+                "depth": "media/short_decks/c45/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.84,
+                "src": "media/short_decks/c45/s06.webp",
+                "depth": "media/short_decks/c45/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.6,
+                "src": "media/short_decks/c45/s07.webp",
+                "depth": "media/short_decks/c45/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c36_ch20_3",
@@ -3096,10 +5338,75 @@
           "time": 195.3,
           "question": "Почему марсиане делают с людьми то же, что европейцы с тасманийцами?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_36.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 11
+          "durationSec": 11,
+          "shortDeck": {
+            "audio": "media/short_decks/c36/audio.m4a",
+            "duration": 115.33,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c36/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c36/s01.webp",
+                "depth": "media/short_decks/c36/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.7,
+                "src": "media/short_decks/c36/s02.webp",
+                "depth": "media/short_decks/c36/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.41,
+                "src": "media/short_decks/c36/s03.webp",
+                "depth": "media/short_decks/c36/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.11,
+                "src": "media/short_decks/c36/s04.webp",
+                "depth": "media/short_decks/c36/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.81,
+                "src": "media/short_decks/c36/s05.webp",
+                "depth": "media/short_decks/c36/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.52,
+                "src": "media/short_decks/c36/s06.webp",
+                "depth": "media/short_decks/c36/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.22,
+                "src": "media/short_decks/c36/s07.webp",
+                "depth": "media/short_decks/c36/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.92,
+                "src": "media/short_decks/c36/s08.webp",
+                "depth": "media/short_decks/c36/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.63,
+                "src": "media/short_decks/c36/s09.webp",
+                "depth": "media/short_decks/c36/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c12_s20_2",
@@ -3264,10 +5571,69 @@
           "time": 110.38,
           "question": "Зачем в книге о войне красная трава?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_37.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c37/audio.m4a",
+            "duration": 114.01,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c37/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c37/s01.webp",
+                "depth": "media/short_decks/c37/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.0,
+                "src": "media/short_decks/c37/s02.webp",
+                "depth": "media/short_decks/c37/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.0,
+                "src": "media/short_decks/c37/s03.webp",
+                "depth": "media/short_decks/c37/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.0,
+                "src": "media/short_decks/c37/s04.webp",
+                "depth": "media/short_decks/c37/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.01,
+                "src": "media/short_decks/c37/s05.webp",
+                "depth": "media/short_decks/c37/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.01,
+                "src": "media/short_decks/c37/s06.webp",
+                "depth": "media/short_decks/c37/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.01,
+                "src": "media/short_decks/c37/s07.webp",
+                "depth": "media/short_decks/c37/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.01,
+                "src": "media/short_decks/c37/s08.webp",
+                "depth": "media/short_decks/c37/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c12_s21_3",
@@ -3432,10 +5798,63 @@
           "time": 85.98,
           "question": "Можно ли доверять рассказчику как свидетелю самого себя?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_35.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c35/audio.m4a",
+            "duration": 110.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c35/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c35/s01.webp",
+                "depth": "media/short_decks/c35/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.33,
+                "src": "media/short_decks/c35/s02.webp",
+                "depth": "media/short_decks/c35/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.65,
+                "src": "media/short_decks/c35/s03.webp",
+                "depth": "media/short_decks/c35/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.98,
+                "src": "media/short_decks/c35/s04.webp",
+                "depth": "media/short_decks/c35/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.31,
+                "src": "media/short_decks/c35/s05.webp",
+                "depth": "media/short_decks/c35/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.64,
+                "src": "media/short_decks/c35/s06.webp",
+                "depth": "media/short_decks/c35/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.96,
+                "src": "media/short_decks/c35/s07.webp",
+                "depth": "media/short_decks/c35/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c12_s22_2",
@@ -3578,10 +5997,63 @@
           "time": 58.24,
           "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_47.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 11
+          "durationSec": 11,
+          "shortDeck": {
+            "audio": "media/short_decks/c47/audio.m4a",
+            "duration": 104.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c47/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c47/s01.webp",
+                "depth": "media/short_decks/c47/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.51,
+                "src": "media/short_decks/c47/s02.webp",
+                "depth": "media/short_decks/c47/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.02,
+                "src": "media/short_decks/c47/s03.webp",
+                "depth": "media/short_decks/c47/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.53,
+                "src": "media/short_decks/c47/s04.webp",
+                "depth": "media/short_decks/c47/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.03,
+                "src": "media/short_decks/c47/s05.webp",
+                "depth": "media/short_decks/c47/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.54,
+                "src": "media/short_decks/c47/s06.webp",
+                "depth": "media/short_decks/c47/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.05,
+                "src": "media/short_decks/c47/s07.webp",
+                "depth": "media/short_decks/c47/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch23_2",
@@ -3589,10 +6061,63 @@
           "time": 132.34,
           "question": "Чем викарий у обедни отличается от обезумевшего священника?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 127.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.85,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.69,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.54,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.38,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.23,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.07,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_s23_2",
@@ -3724,10 +6249,63 @@
           "time": 88.0,
           "question": "Что говорит отношение героев к животным?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_45.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 15
+          "durationSec": 15,
+          "shortDeck": {
+            "audio": "media/short_decks/c45/audio.m4a",
+            "duration": 106.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c45/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c45/s01.webp",
+                "depth": "media/short_decks/c45/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.77,
+                "src": "media/short_decks/c45/s02.webp",
+                "depth": "media/short_decks/c45/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.53,
+                "src": "media/short_decks/c45/s03.webp",
+                "depth": "media/short_decks/c45/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.3,
+                "src": "media/short_decks/c45/s04.webp",
+                "depth": "media/short_decks/c45/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.07,
+                "src": "media/short_decks/c45/s05.webp",
+                "depth": "media/short_decks/c45/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.84,
+                "src": "media/short_decks/c45/s06.webp",
+                "depth": "media/short_decks/c45/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.6,
+                "src": "media/short_decks/c45/s07.webp",
+                "depth": "media/short_decks/c45/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c19_s24_1",
@@ -3746,10 +6324,69 @@
           "time": 256.2,
           "question": "Зачем в книге о войне красная трава?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_37.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c37/audio.m4a",
+            "duration": 114.01,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c37/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c37/s01.webp",
+                "depth": "media/short_decks/c37/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.0,
+                "src": "media/short_decks/c37/s02.webp",
+                "depth": "media/short_decks/c37/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.0,
+                "src": "media/short_decks/c37/s03.webp",
+                "depth": "media/short_decks/c37/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.0,
+                "src": "media/short_decks/c37/s04.webp",
+                "depth": "media/short_decks/c37/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.01,
+                "src": "media/short_decks/c37/s05.webp",
+                "depth": "media/short_decks/c37/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.01,
+                "src": "media/short_decks/c37/s06.webp",
+                "depth": "media/short_decks/c37/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.01,
+                "src": "media/short_decks/c37/s07.webp",
+                "depth": "media/short_decks/c37/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.01,
+                "src": "media/short_decks/c37/s08.webp",
+                "depth": "media/short_decks/c37/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c49_ch24_3",
@@ -3757,10 +6394,75 @@
           "time": 308.02,
           "question": "Какой символ главный: треножник или микроскоп и бактерия?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_49.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c49/audio.m4a",
+            "duration": 124.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c49/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c49/s01.webp",
+                "depth": "media/short_decks/c49/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c49/s02.webp",
+                "depth": "media/short_decks/c49/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c49/s03.webp",
+                "depth": "media/short_decks/c49/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c49/s04.webp",
+                "depth": "media/short_decks/c49/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.1,
+                "src": "media/short_decks/c49/s05.webp",
+                "depth": "media/short_decks/c49/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.87,
+                "src": "media/short_decks/c49/s06.webp",
+                "depth": "media/short_decks/c49/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.65,
+                "src": "media/short_decks/c49/s07.webp",
+                "depth": "media/short_decks/c49/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.42,
+                "src": "media/short_decks/c49/s08.webp",
+                "depth": "media/short_decks/c49/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.2,
+                "src": "media/short_decks/c49/s09.webp",
+                "depth": "media/short_decks/c49/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3903,10 +6605,63 @@
           "time": 164.11,
           "question": "Что говорит отношение героев к животным?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_45.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 21
+          "durationSec": 21,
+          "shortDeck": {
+            "audio": "media/short_decks/c45/audio.m4a",
+            "duration": 106.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c45/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c45/s01.webp",
+                "depth": "media/short_decks/c45/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.77,
+                "src": "media/short_decks/c45/s02.webp",
+                "depth": "media/short_decks/c45/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.53,
+                "src": "media/short_decks/c45/s03.webp",
+                "depth": "media/short_decks/c45/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.3,
+                "src": "media/short_decks/c45/s04.webp",
+                "depth": "media/short_decks/c45/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 65.07,
+                "src": "media/short_decks/c45/s05.webp",
+                "depth": "media/short_decks/c45/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.84,
+                "src": "media/short_decks/c45/s06.webp",
+                "depth": "media/short_decks/c45/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.6,
+                "src": "media/short_decks/c45/s07.webp",
+                "depth": "media/short_decks/c45/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c46_ch25_3",
@@ -3914,10 +6669,63 @@
           "time": 205.13,
           "question": "Почему у главных героев нет имён, а у случайных людей есть?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_46.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 14
+          "durationSec": 14,
+          "shortDeck": {
+            "audio": "media/short_decks/c46/audio.m4a",
+            "duration": 111.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c46/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c46/s01.webp",
+                "depth": "media/short_decks/c46/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.5,
+                "src": "media/short_decks/c46/s02.webp",
+                "depth": "media/short_decks/c46/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.01,
+                "src": "media/short_decks/c46/s03.webp",
+                "depth": "media/short_decks/c46/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.51,
+                "src": "media/short_decks/c46/s04.webp",
+                "depth": "media/short_decks/c46/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.02,
+                "src": "media/short_decks/c46/s05.webp",
+                "depth": "media/short_decks/c46/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.52,
+                "src": "media/short_decks/c46/s06.webp",
+                "depth": "media/short_decks/c46/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.03,
+                "src": "media/short_decks/c46/s07.webp",
+                "depth": "media/short_decks/c46/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4206,10 +7014,69 @@
           "time": 246.98,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4476,10 +7343,69 @@
           "time": 61.22,
           "question": "Кто спасается за деньги: как устроена экономика паники?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_44.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 17
+          "durationSec": 17,
+          "shortDeck": {
+            "audio": "media/short_decks/c44/audio.m4a",
+            "duration": 114.5,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c44/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c44/s01.webp",
+                "depth": "media/short_decks/c44/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.06,
+                "src": "media/short_decks/c44/s02.webp",
+                "depth": "media/short_decks/c44/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.12,
+                "src": "media/short_decks/c44/s03.webp",
+                "depth": "media/short_decks/c44/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.19,
+                "src": "media/short_decks/c44/s04.webp",
+                "depth": "media/short_decks/c44/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.25,
+                "src": "media/short_decks/c44/s05.webp",
+                "depth": "media/short_decks/c44/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.31,
+                "src": "media/short_decks/c44/s06.webp",
+                "depth": "media/short_decks/c44/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.38,
+                "src": "media/short_decks/c44/s07.webp",
+                "depth": "media/short_decks/c44/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.44,
+                "src": "media/short_decks/c44/s08.webp",
+                "depth": "media/short_decks/c44/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_s29_1",
@@ -4498,10 +7424,63 @@
           "time": 230.38,
           "question": "Чем викарий у обедни отличается от обезумевшего священника?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 15
+          "durationSec": 15,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 127.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.85,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.69,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.54,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.38,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.23,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.07,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c26_ch29_1",
@@ -4644,10 +7623,75 @@
           "time": 161.26,
           "question": "Какой символ главный: треножник или микроскоп и бактерия?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_49.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 18
+          "durationSec": 18,
+          "shortDeck": {
+            "audio": "media/short_decks/c49/audio.m4a",
+            "duration": 124.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c49/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c49/s01.webp",
+                "depth": "media/short_decks/c49/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.77,
+                "src": "media/short_decks/c49/s02.webp",
+                "depth": "media/short_decks/c49/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.55,
+                "src": "media/short_decks/c49/s03.webp",
+                "depth": "media/short_decks/c49/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.32,
+                "src": "media/short_decks/c49/s04.webp",
+                "depth": "media/short_decks/c49/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.1,
+                "src": "media/short_decks/c49/s05.webp",
+                "depth": "media/short_decks/c49/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.87,
+                "src": "media/short_decks/c49/s06.webp",
+                "depth": "media/short_decks/c49/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.65,
+                "src": "media/short_decks/c49/s07.webp",
+                "depth": "media/short_decks/c49/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.42,
+                "src": "media/short_decks/c49/s08.webp",
+                "depth": "media/short_decks/c49/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.2,
+                "src": "media/short_decks/c49/s09.webp",
+                "depth": "media/short_decks/c49/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch30_2",
@@ -4655,10 +7699,63 @@
           "time": 198.86,
           "question": "Чем викарий у обедни отличается от обезумевшего священника?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_38.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 19
+          "durationSec": 19,
+          "shortDeck": {
+            "audio": "media/short_decks/c38/audio.m4a",
+            "duration": 127.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c38/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c38/s01.webp",
+                "depth": "media/short_decks/c38/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.85,
+                "src": "media/short_decks/c38/s02.webp",
+                "depth": "media/short_decks/c38/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.69,
+                "src": "media/short_decks/c38/s03.webp",
+                "depth": "media/short_decks/c38/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.54,
+                "src": "media/short_decks/c38/s04.webp",
+                "depth": "media/short_decks/c38/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.38,
+                "src": "media/short_decks/c38/s05.webp",
+                "depth": "media/short_decks/c38/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.23,
+                "src": "media/short_decks/c38/s06.webp",
+                "depth": "media/short_decks/c38/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.07,
+                "src": "media/short_decks/c38/s07.webp",
+                "depth": "media/short_decks/c38/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c48_ch30_3",
@@ -4666,10 +7763,57 @@
           "time": 317.74,
           "question": "Как кончаются главы и почему это так действует?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_48.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 13
+          "durationSec": 13,
+          "shortDeck": {
+            "audio": "media/short_decks/c48/audio.m4a",
+            "duration": 119.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c48/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c48/s01.webp",
+                "depth": "media/short_decks/c48/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.28,
+                "src": "media/short_decks/c48/s02.webp",
+                "depth": "media/short_decks/c48/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.55,
+                "src": "media/short_decks/c48/s03.webp",
+                "depth": "media/short_decks/c48/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.83,
+                "src": "media/short_decks/c48/s04.webp",
+                "depth": "media/short_decks/c48/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.1,
+                "src": "media/short_decks/c48/s05.webp",
+                "depth": "media/short_decks/c48/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.38,
+                "src": "media/short_decks/c48/s06.webp",
+                "depth": "media/short_decks/c48/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -4790,10 +7934,63 @@
           "time": 128.47,
           "question": "Почему беда приходит в цветущем июне и куда пропадает время?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_47.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c47/audio.m4a",
+            "duration": 104.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c47/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c47/s01.webp",
+                "depth": "media/short_decks/c47/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.51,
+                "src": "media/short_decks/c47/s02.webp",
+                "depth": "media/short_decks/c47/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.02,
+                "src": "media/short_decks/c47/s03.webp",
+                "depth": "media/short_decks/c47/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.53,
+                "src": "media/short_decks/c47/s04.webp",
+                "depth": "media/short_decks/c47/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.03,
+                "src": "media/short_decks/c47/s05.webp",
+                "depth": "media/short_decks/c47/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.54,
+                "src": "media/short_decks/c47/s06.webp",
+                "depth": "media/short_decks/c47/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.05,
+                "src": "media/short_decks/c47/s07.webp",
+                "depth": "media/short_decks/c47/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c39_ch31_2",
@@ -4801,10 +7998,69 @@
           "time": 186.25,
           "question": "Как газеты и слухи то глушат, то раздувают панику?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_39.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 16
+          "durationSec": 16,
+          "shortDeck": {
+            "audio": "media/short_decks/c39/audio.m4a",
+            "duration": 131.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c39/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c39/s01.webp",
+                "depth": "media/short_decks/c39/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.16,
+                "src": "media/short_decks/c39/s02.webp",
+                "depth": "media/short_decks/c39/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.32,
+                "src": "media/short_decks/c39/s03.webp",
+                "depth": "media/short_decks/c39/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.48,
+                "src": "media/short_decks/c39/s04.webp",
+                "depth": "media/short_decks/c39/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.64,
+                "src": "media/short_decks/c39/s05.webp",
+                "depth": "media/short_decks/c39/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.81,
+                "src": "media/short_decks/c39/s06.webp",
+                "depth": "media/short_decks/c39/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.97,
+                "src": "media/short_decks/c39/s07.webp",
+                "depth": "media/short_decks/c39/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.13,
+                "src": "media/short_decks/c39/s08.webp",
+                "depth": "media/short_decks/c39/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c40_ch31_3",
@@ -4812,10 +8068,69 @@
           "time": 186.25,
           "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_40.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 16
+          "durationSec": 16,
+          "shortDeck": {
+            "audio": "media/short_decks/c40/audio.m4a",
+            "duration": 109.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c40/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c40/s01.webp",
+                "depth": "media/short_decks/c40/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.45,
+                "src": "media/short_decks/c40/s02.webp",
+                "depth": "media/short_decks/c40/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.9,
+                "src": "media/short_decks/c40/s03.webp",
+                "depth": "media/short_decks/c40/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.35,
+                "src": "media/short_decks/c40/s04.webp",
+                "depth": "media/short_decks/c40/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.8,
+                "src": "media/short_decks/c40/s05.webp",
+                "depth": "media/short_decks/c40/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.25,
+                "src": "media/short_decks/c40/s06.webp",
+                "depth": "media/short_decks/c40/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.7,
+                "src": "media/short_decks/c40/s07.webp",
+                "depth": "media/short_decks/c40/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.15,
+                "src": "media/short_decks/c40/s08.webp",
+                "depth": "media/short_decks/c40/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c27_ch31_0",
@@ -4958,10 +8273,69 @@
           "time": 59.82,
           "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_40.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 10
+          "durationSec": 10,
+          "shortDeck": {
+            "audio": "media/short_decks/c40/audio.m4a",
+            "duration": 109.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c40/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c40/s01.webp",
+                "depth": "media/short_decks/c40/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.45,
+                "src": "media/short_decks/c40/s02.webp",
+                "depth": "media/short_decks/c40/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.9,
+                "src": "media/short_decks/c40/s03.webp",
+                "depth": "media/short_decks/c40/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.35,
+                "src": "media/short_decks/c40/s04.webp",
+                "depth": "media/short_decks/c40/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.8,
+                "src": "media/short_decks/c40/s05.webp",
+                "depth": "media/short_decks/c40/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.25,
+                "src": "media/short_decks/c40/s06.webp",
+                "depth": "media/short_decks/c40/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.7,
+                "src": "media/short_decks/c40/s07.webp",
+                "depth": "media/short_decks/c40/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.15,
+                "src": "media/short_decks/c40/s08.webp",
+                "depth": "media/short_decks/c40/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c28_ch32_1",
@@ -5013,10 +8387,69 @@
           "time": 278.28,
           "question": "Что общество делает с катастрофой после победы и что остаётся в свидетеле?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_40.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 16
+          "durationSec": 16,
+          "shortDeck": {
+            "audio": "media/short_decks/c40/audio.m4a",
+            "duration": 109.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c40/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c40/s01.webp",
+                "depth": "media/short_decks/c40/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.45,
+                "src": "media/short_decks/c40/s02.webp",
+                "depth": "media/short_decks/c40/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.9,
+                "src": "media/short_decks/c40/s03.webp",
+                "depth": "media/short_decks/c40/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.35,
+                "src": "media/short_decks/c40/s04.webp",
+                "depth": "media/short_decks/c40/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.8,
+                "src": "media/short_decks/c40/s05.webp",
+                "depth": "media/short_decks/c40/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.25,
+                "src": "media/short_decks/c40/s06.webp",
+                "depth": "media/short_decks/c40/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.7,
+                "src": "media/short_decks/c40/s07.webp",
+                "depth": "media/short_decks/c40/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.15,
+                "src": "media/short_decks/c40/s08.webp",
+                "depth": "media/short_decks/c40/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch32_7",
@@ -5024,10 +8457,81 @@
           "time": 308.26,
           "question": "Почему жена почти не появляется, а ей отдана последняя строка?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_43.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c43/audio.m4a",
+            "duration": 123.09,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c43/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c43/s01.webp",
+                "depth": "media/short_decks/c43/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.31,
+                "src": "media/short_decks/c43/s02.webp",
+                "depth": "media/short_decks/c43/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c43/s03.webp",
+                "depth": "media/short_decks/c43/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.93,
+                "src": "media/short_decks/c43/s04.webp",
+                "depth": "media/short_decks/c43/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.24,
+                "src": "media/short_decks/c43/s05.webp",
+                "depth": "media/short_decks/c43/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.55,
+                "src": "media/short_decks/c43/s06.webp",
+                "depth": "media/short_decks/c43/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.85,
+                "src": "media/short_decks/c43/s07.webp",
+                "depth": "media/short_decks/c43/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.16,
+                "src": "media/short_decks/c43/s08.webp",
+                "depth": "media/short_decks/c43/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.47,
+                "src": "media/short_decks/c43/s09.webp",
+                "depth": "media/short_decks/c43/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.78,
+                "src": "media/short_decks/c43/s10.webp",
+                "depth": "media/short_decks/c43/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c32_ch32_8",
@@ -5035,10 +8539,75 @@
           "time": 319.88,
           "question": "Что такое сакральное?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_32.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 37
+          "durationSec": 37,
+          "shortDeck": {
+            "audio": "media/short_decks/c32/audio.m4a",
+            "duration": 115.12,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c32/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c32/s01.webp",
+                "depth": "media/short_decks/c32/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.68,
+                "src": "media/short_decks/c32/s02.webp",
+                "depth": "media/short_decks/c32/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.36,
+                "src": "media/short_decks/c32/s03.webp",
+                "depth": "media/short_decks/c32/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.04,
+                "src": "media/short_decks/c32/s04.webp",
+                "depth": "media/short_decks/c32/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.72,
+                "src": "media/short_decks/c32/s05.webp",
+                "depth": "media/short_decks/c32/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.4,
+                "src": "media/short_decks/c32/s06.webp",
+                "depth": "media/short_decks/c32/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.08,
+                "src": "media/short_decks/c32/s07.webp",
+                "depth": "media/short_decks/c32/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.76,
+                "src": "media/short_decks/c32/s08.webp",
+                "depth": "media/short_decks/c32/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.44,
+                "src": "media/short_decks/c32/s09.webp",
+                "depth": "media/short_decks/c32/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c33_ch32_9",
@@ -5046,10 +8615,81 @@
           "time": 319.88,
           "question": "Почему истина — это «кто», а не «что»?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_33.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 37
+          "durationSec": 37,
+          "shortDeck": {
+            "audio": "media/short_decks/c33/audio.m4a",
+            "duration": 118.4,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c33/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c33/s01.webp",
+                "depth": "media/short_decks/c33/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.84,
+                "src": "media/short_decks/c33/s02.webp",
+                "depth": "media/short_decks/c33/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 31.68,
+                "src": "media/short_decks/c33/s03.webp",
+                "depth": "media/short_decks/c33/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.52,
+                "src": "media/short_decks/c33/s04.webp",
+                "depth": "media/short_decks/c33/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.36,
+                "src": "media/short_decks/c33/s05.webp",
+                "depth": "media/short_decks/c33/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.2,
+                "src": "media/short_decks/c33/s06.webp",
+                "depth": "media/short_decks/c33/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.04,
+                "src": "media/short_decks/c33/s07.webp",
+                "depth": "media/short_decks/c33/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.88,
+                "src": "media/short_decks/c33/s08.webp",
+                "depth": "media/short_decks/c33/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.72,
+                "src": "media/short_decks/c33/s09.webp",
+                "depth": "media/short_decks/c33/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.56,
+                "src": "media/short_decks/c33/s10.webp",
+                "depth": "media/short_decks/c33/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []

@@ -121,10 +121,33 @@
           "time": 217.78,
           "question": "Почему эту книгу стоит разбирать: в чём её сила воздействия?",
           "anchor": "Вот здесь стоит задуматься. Не каждый текст, прочитанный вслух,",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 88.1,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 22.88,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.42,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_s00_1",
@@ -132,10 +155,63 @@
           "time": 255.07,
           "question": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?",
           "anchor": "Три вопроса подряд. Зачем роману о войне такой эпиграф?",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 120.05,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 9.64,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.86,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.48,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.3,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.48,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.68,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.18,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -332,10 +408,57 @@
           "time": 143.36,
           "question": "Чего человечество боится больше всего — существ без эмоций?",
           "anchor": "Остановимся на минуту. Какой портрет человека рисует Уэллс в",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 139.41,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.32,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.74,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.16,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.9,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.44,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 115.56,
+                "src": "media/short_decks/c03/s07.webp",
+                "depth": "media/short_decks/c03/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c04_s01_2",
@@ -343,10 +466,69 @@
           "time": 183.14,
           "question": "Что это за война и почему людям не за что воевать?",
           "anchor": "Что это за война? Какой это тип войны, и",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.74,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.48,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.22,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.22,
+                "src": "media/short_decks/c04/s09.webp",
+                "depth": "media/short_decks/c04/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.04,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.66,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.62,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.68,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c36_ch01_3",
@@ -543,10 +725,45 @@
           "time": 126.31,
           "question": "Что значит недописанная фраза статьи?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_27.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 7
+          "durationSec": 7,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 98.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.1,
+                "src": "media/short_decks/c27/s02.webp",
+                "depth": "media/short_decks/c27/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.34,
+                "src": "media/short_decks/c27/s03.webp",
+                "depth": "media/short_decks/c27/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.15,
+                "src": "media/short_decks/c27/s04.webp",
+                "depth": "media/short_decks/c27/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.51,
+                "src": "media/short_decks/c27/s05.webp",
+                "depth": "media/short_decks/c27/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c49_ch02_1",
@@ -807,10 +1024,69 @@
           "time": 61.52,
           "question": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?",
           "anchor": "Запомните эту мечту о монетах и манускрипте: мы вернёмся",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 135.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 11.04,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.04,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.84,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.6,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.76,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.7,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.22,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.22,
+                "src": "media/short_decks/c06/s09.webp",
+                "depth": "media/short_decks/c06/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c05_s03_1",
@@ -818,10 +1094,57 @@
           "time": 232.32,
           "question": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?",
           "anchor": "Откуда этот страх и это отвращение? Ведь марсианин ещё",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 106.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.38,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.74,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.34,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.72,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.44,
+                "src": "media/short_decks/c05/s07.webp",
+                "depth": "media/short_decks/c05/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.46,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c35_ch03_2",
@@ -1006,10 +1329,57 @@
           "time": 184.5,
           "question": "Что говорит первый взгляд на марсиан и почему первые жертвы — учёные?",
           "anchor": "Делегация шла устанавливать контакт с разумными существами. В ней",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 106.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.38,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.74,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.34,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.72,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.44,
+                "src": "media/short_decks/c05/s07.webp",
+                "depth": "media/short_decks/c05/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.46,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c06_s04_1",
@@ -1017,10 +1387,69 @@
           "time": 237.16,
           "question": "Почему философ-прогрессист бежит в безотчётном ужасе: насколько тонок налёт цивилизации?",
           "anchor": "Ещё днём рассказчик мечтал изучить монеты и манускрипты пришельцев.",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 135.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 11.04,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.04,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.84,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.6,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.76,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.7,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.22,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.22,
+                "src": "media/short_decks/c06/s09.webp",
+                "depth": "media/short_decks/c06/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c07_s04_2",
@@ -1028,10 +1457,51 @@
           "time": 257.16,
           "question": "Свободен ли разум или он занят защитой от иррационального?",
           "anchor": "Вспомним, кто бежит по вереску, всхлипывая: автор статьи о",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 33.94,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.52,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.66,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.64,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.1,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1152,10 +1622,51 @@
           "time": 165.3,
           "question": "Свободен ли разум или он занят защитой от иррационального?",
           "anchor": "Как быстро ум возвращается к привычному! Пять минут назад",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 33.94,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.52,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.66,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.64,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.1,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch05_2",
@@ -1245,10 +1756,69 @@
           "time": 280.6,
           "question": "Что это за война и почему людям не за что воевать?",
           "anchor": "Птица с острова Маврикий — это додо, тот самый",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.74,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.48,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.22,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.22,
+                "src": "media/short_decks/c04/s09.webp",
+                "depth": "media/short_decks/c04/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.04,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.66,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.62,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.68,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c49_ch05_3",
@@ -1637,10 +2207,51 @@
           "time": 291.44,
           "question": "Откуда военная лихорадка «раздавить, пока не укусило»?",
           "anchor": "Солдат сам ставит вопрос о грехе — и тут",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 121.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.68,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.18,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.56,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.52,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1761,10 +2372,51 @@
           "time": 65.49,
           "question": "Откуда военная лихорадка «раздавить, пока не укусило»?",
           "anchor": "Ещё вчера этот человек бежал по вереску, всхлипывая, как",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 121.56,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.68,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 41.18,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.56,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.52,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c43_ch07_1",
@@ -2183,10 +2835,51 @@
           "time": 206.97,
           "question": "Почему у марсиан нет колеса: механический или органический взгляд на мир?",
           "anchor": "Отметьте себе эту подробность. Колесо разбитой двуколки ещё вертится,",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 128.78,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 7.62,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 19.01,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.22,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.84,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.06,
+                "src": "media/short_decks/c13/s09.webp",
+                "depth": "media/short_decks/c13/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -2307,10 +3000,57 @@
           "time": 69.94,
           "question": "Что такое чистый разум без этики, каким его видят из развалин?",
           "anchor": "Отметьте себе эту догадку: машина как тело, которым управляет",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.82,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.9,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.47,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.04,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.06,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c36_ch09_2",
@@ -2394,10 +3134,45 @@
           "time": 139.18,
           "question": "Действительно ли «с человечеством покончено»?",
           "anchor": "Запомните этого солдата. Пройдёт больше двух недель, и он",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 107.86,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.98,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.58,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.82,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.6,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c47_ch09_3",
@@ -2899,10 +3674,45 @@
           "time": 130.53,
           "question": "Действительно ли «с человечеством покончено»?",
           "anchor": "Запомните это сравнение: люди и муравьи. Пройдёт больше двух",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 107.86,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.98,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.58,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.82,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.6,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_s11_1",
@@ -2910,10 +3720,69 @@
           "time": 295.15,
           "question": "Есть ли у марсиан сакральное и как его распознать?",
           "anchor": "Марсиане отступают и тратят время на то, чтобы унести",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 130.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.82,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.68,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.68,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.86,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.74,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.72,
+                "src": "media/short_decks/c15/s09.webp",
+                "depth": "media/short_decks/c15/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.94,
+                "src": "media/short_decks/c15/s08.webp",
+                "depth": "media/short_decks/c15/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c41_ch11_2",
@@ -3104,10 +3973,63 @@
           "time": 270.64,
           "question": "Какие три вопроса ставит эпиграф и чем хорош хороший вопрос?",
           "anchor": "Вспомним ответ рассказчика: на вопрос «кто они?» он ответил",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 120.05,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 9.64,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.86,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.48,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.3,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.48,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.68,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.18,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c32_ch12_2",
@@ -3191,10 +4113,45 @@
           "time": 291.02,
           "question": "Чья вера настоящая — священника или философа?",
           "anchor": "Остановимся на минуту. Почему священник у Уэллса показан слабым",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 102.17,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 35.96,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.98,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.54,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 87.9,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch12_3",
@@ -3772,10 +4729,51 @@
           "time": 130.8,
           "question": "Что происходит с людьми, когда рушится иерархия?",
           "anchor": "Остановимся на минуту. Что странного в этом донесении? Как",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 111.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.34,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.56,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.56,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.0,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.64,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_s14_2",
@@ -3783,10 +4781,63 @@
           "time": 254.78,
           "question": "Что на самом деле погибло в этой войне — почему это крушение мифа?",
           "anchor": "Марсиане прямо на поле боя чинят повреждённую машину. Запомните",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.4,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.18,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.22,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.84,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.1,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -3907,10 +4958,69 @@
           "time": 248.7,
           "question": "Что это за война и почему людям не за что воевать?",
           "anchor": "Сначала люди сравнивают себя с потревоженным ульем. Потом рассказчик",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 121.0,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.74,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.48,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.22,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.22,
+                "src": "media/short_decks/c04/s09.webp",
+                "depth": "media/short_decks/c04/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.04,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.66,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.62,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.68,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_s15_1",
@@ -3918,10 +5028,63 @@
           "time": 299.74,
           "question": "Что на самом деле погибло в этой войне — почему это крушение мифа?",
           "anchor": "Величайшая держава мира за одну ночь перестаёт сопротивляться. Почему",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.4,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.18,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.22,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.84,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.1,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch15_2",
@@ -4112,10 +5275,51 @@
           "time": 48.62,
           "question": "Что происходит с людьми, когда рушится иерархия?",
           "anchor": "Полиция, железные дороги, правительство — всё, что держало порядок,",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 111.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.34,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.56,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.56,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.0,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.64,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c34_ch16_1",
@@ -4711,10 +5915,51 @@
           "time": 42.74,
           "question": "Что происходит с людьми, когда рушится иерархия?",
           "anchor": "Запомните эти слова. Падение цивилизации — круг номер одиннадцать.",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 111.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.34,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.56,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.56,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.0,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.64,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch18_1",
@@ -5414,10 +6659,57 @@
           "time": 230.92,
           "question": "Что такое чистый разум без этики, каким его видят из развалин?",
           "anchor": "Подумаем над этим. Что значит связка «мозг без тела",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.82,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.9,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.47,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.04,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.06,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c08_s20_3",
@@ -5425,10 +6717,63 @@
           "time": 252.86,
           "question": "Кто для нас чужой?",
           "anchor": "А теперь мысленный опыт. Представьте, что крышка цилиндра отвинчивается",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 131.45,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 18.9,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.24,
+                "src": "media/short_decks/c08/s10.webp",
+                "depth": "media/short_decks/c08/s10_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.94,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.7,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.62,
+                "src": "media/short_decks/c08/s07.webp",
+                "depth": "media/short_decks/c08/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.04,
+                "src": "media/short_decks/c08/s08.webp",
+                "depth": "media/short_decks/c08/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -5549,10 +6894,69 @@
           "time": 28.04,
           "question": "Есть ли у марсиан сакральное и как его распознать?",
           "anchor": "Запомните: работают, как муравьи, без сна и отдыха. Есть",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 130.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.82,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.68,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.68,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.86,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.74,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.72,
+                "src": "media/short_decks/c15/s09.webp",
+                "depth": "media/short_decks/c15/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.94,
+                "src": "media/short_decks/c15/s08.webp",
+                "depth": "media/short_decks/c15/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_s21_1",
@@ -5560,10 +6964,63 @@
           "time": 75.24,
           "question": "Что на самом деле погибло в этой войне — почему это крушение мифа?",
           "anchor": "Запомните это «несущественное» отличие. К нему мы вернёмся в",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.4,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.18,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.22,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.84,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.1,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c37_ch21_5",
@@ -5641,10 +7098,57 @@
           "time": 168.06,
           "question": "Что такое чистый разум без этики, каким его видят из развалин?",
           "anchor": "Чистый разум, который меняет машины, как одежду. Об этом",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.82,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.9,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.47,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.04,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.06,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c14_s21_4",
@@ -5652,10 +7156,69 @@
           "time": 168.06,
           "question": "Правы ли марсиане и что им ответить?",
           "anchor": "Чистый разум, который меняет машины, как одежду. Об этом",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 111.04,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 17.88,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.78,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.34,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.78,
+                "src": "media/short_decks/c14/s07.webp",
+                "depth": "media/short_decks/c14/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.64,
+                "src": "media/short_decks/c14/s08.webp",
+                "depth": "media/short_decks/c14/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.68,
+                "src": "media/short_decks/c14/s11.webp",
+                "depth": "media/short_decks/c14/s11_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.0,
+                "src": "media/short_decks/c14/s12.webp",
+                "depth": "media/short_decks/c14/s12_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.0,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c13_s21_5",
@@ -5663,10 +7226,51 @@
           "time": 229.72,
           "question": "Почему у марсиан нет колеса: механический или органический взгляд на мир?",
           "anchor": "Остановимся на минуту. Почему у марсиан нет колеса? Как",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 128.78,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 7.62,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 19.01,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 54.22,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.84,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.06,
+                "src": "media/short_decks/c13/s09.webp",
+                "depth": "media/short_decks/c13/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -5787,10 +7391,57 @@
           "time": 85.98,
           "question": "Как рассказчик оправдывает убийство священника — «жертва обстоятельств»?",
           "anchor": "Рассказчик заранее готовит читателя к тому, что будет дальше,",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 108.44,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.68,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.26,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.72,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.64,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.5,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.94,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c35_ch22_3",
@@ -5862,10 +7513,57 @@
           "time": 148.24,
           "question": "Что такое чистый разум без этики, каким его видят из развалин?",
           "anchor": "Машина сама, на месте, из глины делает металл, а",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 127.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 8.82,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.9,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.62,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.47,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.04,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 104.06,
+                "src": "media/short_decks/c12/s08.webp",
+                "depth": "media/short_decks/c12/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_s22_3",
@@ -5873,10 +7571,69 @@
           "time": 248.28,
           "question": "Есть ли у марсиан сакральное и как его распознать?",
           "anchor": "Марсиане работают без сна, обмениваются мыслями без слов, едят",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 130.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.82,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.68,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.68,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.86,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.74,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.72,
+                "src": "media/short_decks/c15/s09.webp",
+                "depth": "media/short_decks/c15/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.94,
+                "src": "media/short_decks/c15/s08.webp",
+                "depth": "media/short_decks/c15/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -6125,10 +7882,57 @@
           "time": 229.42,
           "question": "Как рассказчик оправдывает убийство священника — «жертва обстоятельств»?",
           "anchor": "Философ-позитивист, автор статьи о нравственном прогрессе, бьёт священника, который",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 108.44,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.68,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.26,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.72,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.64,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.5,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.94,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -6313,10 +8117,69 @@
           "time": 184.82,
           "question": "Кто я: почему самооценка скачет от «беседовал с Богом» до «низшего животного»?",
           "anchor": "Запомните эти слова: «не царь Земли, а животное». Мы",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 123.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.48,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.26,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.8,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.78,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.72,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.06,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.28,
+                "src": "media/short_decks/c19/s07.webp",
+                "depth": "media/short_decks/c19/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 113.2,
+                "src": "media/short_decks/c19/s08.webp",
+                "depth": "media/short_decks/c19/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c37_ch24_2",
@@ -6583,10 +8446,57 @@
           "time": 82.81,
           "question": "Как рассказчик оправдывает убийство священника — «жертва обстоятельств»?",
           "anchor": "Вот здесь стоит задуматься. Действительно ли рассказчик стал жертвой",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 108.44,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.68,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.26,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 34.72,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.64,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.5,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.94,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c19_s25_1",
@@ -6594,10 +8504,69 @@
           "time": 164.11,
           "question": "Кто я: почему самооценка скачет от «беседовал с Богом» до «низшего животного»?",
           "anchor": "Ночью — беседа с Богом, утром — крыса, которую",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 123.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.48,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.26,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.8,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.78,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.72,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.06,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.28,
+                "src": "media/short_decks/c19/s07.webp",
+                "depth": "media/short_decks/c19/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 113.2,
+                "src": "media/short_decks/c19/s08.webp",
+                "depth": "media/short_decks/c19/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c45_ch25_2",
@@ -6846,10 +8815,45 @@
           "time": 101.16,
           "question": "Действительно ли «с человечеством покончено»?",
           "anchor": "Остановимся на минуту. Артиллерист сидит в кустах на окраине",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 107.86,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.98,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.58,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.82,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.6,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c21_s26_1",
@@ -6857,10 +8861,63 @@
           "time": 210.26,
           "question": "Цивилизация — это «удовольствие», без которого можно обойтись?",
           "anchor": "Вопрос для размышления. Философ спрашивает: к чему жить без",
-          "shortSrc": "media/shorts/circle_21.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 98.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c21/s01.webp",
+                "depth": "media/short_decks/c21/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.86,
+                "src": "media/short_decks/c21/s02.webp",
+                "depth": "media/short_decks/c21/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.04,
+                "src": "media/short_decks/c21/s03.webp",
+                "depth": "media/short_decks/c21/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.04,
+                "src": "media/short_decks/c21/s04.webp",
+                "depth": "media/short_decks/c21/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.56,
+                "src": "media/short_decks/c21/s05.webp",
+                "depth": "media/short_decks/c21/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.8,
+                "src": "media/short_decks/c21/s06.webp",
+                "depth": "media/short_decks/c21/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.4,
+                "src": "media/short_decks/c21/s07.webp",
+                "depth": "media/short_decks/c21/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c22_s26_2",
@@ -6868,10 +8925,57 @@
           "time": 278.86,
           "question": "Почему философ восхищается обывателем-артиллеристом?",
           "anchor": "Запомните этот восторг: «Да вы настоящий человек!» Писатель-философ хватает",
-          "shortSrc": "media/shorts/circle_22.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 133.1,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.86,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.62,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.34,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.34,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.26,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.26,
+                "src": "media/short_decks/c22/s07.webp",
+                "depth": "media/short_decks/c22/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -6992,10 +9096,57 @@
           "time": 119.62,
           "question": "Почему философ восхищается обывателем-артиллеристом?",
           "anchor": "Подумаем над этим. Что именно критикует артиллерист: обывателя, цивилизацию",
-          "shortSrc": "media/shorts/circle_22.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 133.1,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.86,
+                "src": "media/short_decks/c22/s01.webp",
+                "depth": "media/short_decks/c22/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.62,
+                "src": "media/short_decks/c22/s03.webp",
+                "depth": "media/short_decks/c22/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.34,
+                "src": "media/short_decks/c22/s04.webp",
+                "depth": "media/short_decks/c22/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.34,
+                "src": "media/short_decks/c22/s05.webp",
+                "depth": "media/short_decks/c22/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.26,
+                "src": "media/short_decks/c22/s06.webp",
+                "depth": "media/short_decks/c22/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.26,
+                "src": "media/short_decks/c22/s07.webp",
+                "depth": "media/short_decks/c22/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c23_s27_1",
@@ -7003,10 +9154,63 @@
           "time": 206.48,
           "question": "Чем программа артиллериста похожа на фашизм?",
           "anchor": "Жить, размножаться, растить детей. Слабых выбрасывать, бесполезным — умереть.",
-          "shortSrc": "media/shorts/circle_23.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 127.62,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.94,
+                "src": "media/short_decks/c23/s01.webp",
+                "depth": "media/short_decks/c23/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.5,
+                "src": "media/short_decks/c23/s03.webp",
+                "depth": "media/short_decks/c23/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.2,
+                "src": "media/short_decks/c23/s04.webp",
+                "depth": "media/short_decks/c23/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.2,
+                "src": "media/short_decks/c23/s02.webp",
+                "depth": "media/short_decks/c23/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.62,
+                "src": "media/short_decks/c23/s05.webp",
+                "depth": "media/short_decks/c23/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 84.46,
+                "src": "media/short_decks/c23/s06.webp",
+                "depth": "media/short_decks/c23/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 116.98,
+                "src": "media/short_decks/c23/s07.webp",
+                "depth": "media/short_decks/c23/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c44_ch27_2",
@@ -7197,10 +9401,75 @@
           "time": 87.22,
           "question": "Почему фашизм — религия испуганного лавочника?",
           "anchor": "Кем оказался артиллерист, который клеймил «канцелярских крыс» за слабость",
-          "shortSrc": "media/shorts/circle_24.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 144.78,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.86,
+                "src": "media/short_decks/c24/s05.webp",
+                "depth": "media/short_decks/c24/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 32.6,
+                "src": "media/short_decks/c24/s06.webp",
+                "depth": "media/short_decks/c24/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.6,
+                "src": "media/short_decks/c24/s01.webp",
+                "depth": "media/short_decks/c24/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.72,
+                "src": "media/short_decks/c24/s08.webp",
+                "depth": "media/short_decks/c24/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.74,
+                "src": "media/short_decks/c24/s02.webp",
+                "depth": "media/short_decks/c24/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.58,
+                "src": "media/short_decks/c24/s07.webp",
+                "depth": "media/short_decks/c24/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.66,
+                "src": "media/short_decks/c24/s04.webp",
+                "depth": "media/short_decks/c24/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 121.28,
+                "src": "media/short_decks/c24/s03.webp",
+                "depth": "media/short_decks/c24/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 132.4,
+                "src": "media/short_decks/c24/s10.webp",
+                "depth": "media/short_decks/c24/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c16_s28_1",
@@ -7208,10 +9477,57 @@
           "time": 141.08,
           "question": "На чём держится воля к жизни?",
           "anchor": "Люди пляшут до рассвета под взглядом марсианина, а потом",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 127.01,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.94,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 15.38,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.88,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.72,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.38,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 113.46,
+                "src": "media/short_decks/c16/s08.webp",
+                "depth": "media/short_decks/c16/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c25_s28_2",
@@ -7219,10 +9535,69 @@
           "time": 280.74,
           "question": "Почему на крыше рассказчик чувствует, что предал человечество?",
           "anchor": "Вот здесь стоит задуматься. Что значит «снова стал вникать",
-          "shortSrc": "media/shorts/circle_25.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 131.4,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c25/s01.webp",
+                "depth": "media/short_decks/c25/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.52,
+                "src": "media/short_decks/c25/s02.webp",
+                "depth": "media/short_decks/c25/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.78,
+                "src": "media/short_decks/c25/s03.webp",
+                "depth": "media/short_decks/c25/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.28,
+                "src": "media/short_decks/c25/s05.webp",
+                "depth": "media/short_decks/c25/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.94,
+                "src": "media/short_decks/c25/s04.webp",
+                "depth": "media/short_decks/c25/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.94,
+                "src": "media/short_decks/c25/s08.webp",
+                "depth": "media/short_decks/c25/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.36,
+                "src": "media/short_decks/c25/s06.webp",
+                "depth": "media/short_decks/c25/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.36,
+                "src": "media/short_decks/c25/s07.webp",
+                "depth": "media/short_decks/c25/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -7413,10 +9788,69 @@
           "time": 170.64,
           "question": "Есть ли у марсиан сакральное и как его распознать?",
           "anchor": "Неподвижный марсианин часами воет над пустым городом. Что это:",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 130.22,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.82,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.68,
+                "src": "media/short_decks/c15/s07.webp",
+                "depth": "media/short_decks/c15/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.68,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.86,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.74,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.74,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.72,
+                "src": "media/short_decks/c15/s09.webp",
+                "depth": "media/short_decks/c15/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.94,
+                "src": "media/short_decks/c15/s08.webp",
+                "depth": "media/short_decks/c15/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c38_ch29_3",
@@ -7488,10 +9922,51 @@
           "time": 325.5,
           "question": "Зачем жить без цивилизации: что значит мёртвый Лондон?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_26.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 21
+          "durationSec": 21,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 125.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.59,
+                "src": "media/short_decks/c26/s01.webp",
+                "depth": "media/short_decks/c26/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.14,
+                "src": "media/short_decks/c26/s02.webp",
+                "depth": "media/short_decks/c26/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.5,
+                "src": "media/short_decks/c26/s03.webp",
+                "depth": "media/short_decks/c26/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.0,
+                "src": "media/short_decks/c26/s04.webp",
+                "depth": "media/short_decks/c26/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.0,
+                "src": "media/short_decks/c26/s05.webp",
+                "depth": "media/short_decks/c26/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -7612,10 +10087,63 @@
           "time": 126.8,
           "question": "Что на самом деле погибло в этой войне — почему это крушение мифа?",
           "anchor": "Вопрос для размышления. Верите ли вы, что на Марсе",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.4,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.18,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.22,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.84,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.1,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c49_ch30_1",
@@ -8138,10 +10666,45 @@
           "time": 289.65,
           "question": "Что значит недописанная фраза статьи?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_27.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 98.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 6.1,
+                "src": "media/short_decks/c27/s02.webp",
+                "depth": "media/short_decks/c27/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.34,
+                "src": "media/short_decks/c27/s03.webp",
+                "depth": "media/short_decks/c27/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.15,
+                "src": "media/short_decks/c27/s04.webp",
+                "depth": "media/short_decks/c27/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.51,
+                "src": "media/short_decks/c27/s05.webp",
+                "depth": "media/short_decks/c27/s05_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -8262,10 +10825,63 @@
           "time": 24.1,
           "question": "Что на самом деле погибло в этой войне — почему это крушение мифа?",
           "anchor": "Они уносили своего погибшего с поля боя — но",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 114.24,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.4,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.08,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.18,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 59.22,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.84,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.1,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c40_ch32_5",
@@ -8343,10 +10959,51 @@
           "time": 118.12,
           "question": "Что дало человечеству вторжение?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_28.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 9
+          "durationSec": 9,
+          "shortDeck": {
+            "audio": "media/short_decks/c28/audio.m4a",
+            "duration": 123.14,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c28/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 16.96,
+                "src": "media/short_decks/c28/s02.webp",
+                "depth": "media/short_decks/c28/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.74,
+                "src": "media/short_decks/c28/s03.webp",
+                "depth": "media/short_decks/c28/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.04,
+                "src": "media/short_decks/c28/s04.webp",
+                "depth": "media/short_decks/c28/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.98,
+                "src": "media/short_decks/c28/s05.webp",
+                "depth": "media/short_decks/c28/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.9,
+                "src": "media/short_decks/c28/s06.webp",
+                "depth": "media/short_decks/c28/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c29_ch32_2",
@@ -8354,10 +11011,63 @@
           "time": 176.04,
           "question": "Придётся ли нам самим стать марсианами: вид или цивилизация?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_29.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 29
+          "durationSec": 29,
+          "shortDeck": {
+            "audio": "media/short_decks/c29/audio.m4a",
+            "duration": 111.92,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c29/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.07,
+                "src": "media/short_decks/c29/s06.webp",
+                "depth": "media/short_decks/c29/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 16.59,
+                "src": "media/short_decks/c29/s01.webp",
+                "depth": "media/short_decks/c29/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.51,
+                "src": "media/short_decks/c29/s04.webp",
+                "depth": "media/short_decks/c29/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.39,
+                "src": "media/short_decks/c29/s05.webp",
+                "depth": "media/short_decks/c29/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.91,
+                "src": "media/short_decks/c29/s08.webp",
+                "depth": "media/short_decks/c29/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.41,
+                "src": "media/short_decks/c29/s07.webp",
+                "depth": "media/short_decks/c29/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.87,
+                "src": "media/short_decks/c29/s09.webp",
+                "depth": "media/short_decks/c29/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c30_ch32_3",
@@ -8365,10 +11075,57 @@
           "time": 176.04,
           "question": "Как сформулировать главную дилемму и какие на неё есть ответы?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_30.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 29
+          "durationSec": 29,
+          "shortDeck": {
+            "audio": "media/short_decks/c30/audio.m4a",
+            "duration": 124.25,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c30/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.56,
+                "src": "media/short_decks/c30/s02.webp",
+                "depth": "media/short_decks/c30/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.56,
+                "src": "media/short_decks/c30/s03.webp",
+                "depth": "media/short_decks/c30/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.53,
+                "src": "media/short_decks/c30/s04.webp",
+                "depth": "media/short_decks/c30/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.76,
+                "src": "media/short_decks/c30/s06.webp",
+                "depth": "media/short_decks/c30/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.58,
+                "src": "media/short_decks/c30/s07.webp",
+                "depth": "media/short_decks/c30/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.14,
+                "src": "media/short_decks/c30/s08.webp",
+                "depth": "media/short_decks/c30/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c31_ch32_4",
@@ -8376,10 +11133,63 @@
           "time": 206.26,
           "question": "Решают ли дилемму религия и бессмертие?",
           "anchor": "",
-          "shortSrc": "media/shorts/circle_31.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 14
+          "durationSec": 14,
+          "shortDeck": {
+            "audio": "media/short_decks/c31/audio.m4a",
+            "duration": 109.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c31/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 7.22,
+                "src": "media/short_decks/c31/s01.webp",
+                "depth": "media/short_decks/c31/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 12.22,
+                "src": "media/short_decks/c31/s02.webp",
+                "depth": "media/short_decks/c31/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 17.22,
+                "src": "media/short_decks/c31/s03.webp",
+                "depth": "media/short_decks/c31/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 29.2,
+                "src": "media/short_decks/c31/s04.webp",
+                "depth": "media/short_decks/c31/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.68,
+                "src": "media/short_decks/c31/s05.webp",
+                "depth": "media/short_decks/c31/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.4,
+                "src": "media/short_decks/c31/s06.webp",
+                "depth": "media/short_decks/c31/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.92,
+                "src": "media/short_decks/c31/s07.webp",
+                "depth": "media/short_decks/c31/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c40_ch32_6",
